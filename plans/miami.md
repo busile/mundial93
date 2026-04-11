@@ -1,0 +1,47 @@
+# Miami / Fort Lauderdale — Activity Plan
+**Dates:** Wednesday Jul 1 – Saturday Jul 4  
+**Hotel:** Hilton Fort Lauderdale Marina  
+**Game:** Game 32 — Friday Jul 3 @ Hard Rock Stadium, Miami Gardens (~40 km)
+
+---
+
+## Day 1 — Wednesday Jul 1 | Arrival & Recovery
+*Overnight flight from Israel — keep it minimal*
+
+- Check in, freshen up, hotel pool
+- Late afternoon stroll on **Las Olas Boulevard** (walkable from hotel)
+- Dinner on Las Olas
+
+---
+
+## Day 2 — Thursday Jul 2 | Main Activity Day
+
+- **Morning (9am):** Everglades Airboat Tour — ~45 min drive from hotel. Seated in a boat (easy for grandfather), thrilling for the 13YO. Go early before heat and afternoon storms.
+- **Afternoon:** Hotel pool + rest — Florida in July is 32°C+ with near-daily thunderstorms 2–4pm
+- **Evening:** Waterfront/marina dinner near hotel OR Fort Lauderdale water taxi canal cruise (~1 hour, easy for grandfather)
+
+---
+
+## Day 3 — Friday Jul 3 | Game Day
+
+- **Morning:** Fort Lauderdale Beach (~5 km from hotel) — go early (8–10am). Grandfather in shade, son swims.
+- **Afternoon:** Rest at hotel, shower, get into game-day spirit
+- **Pre-game:** Leave hotel 2–3 hours before kick-off. Arrive early for FIFA Fan Zone atmosphere outside the stadium.
+- **Evening:** Game 32 at Hard Rock Stadium
+
+> **TO CONFIRM:** Kick-off time for Game 32 — affects how much morning time is available
+
+---
+
+## Day 4 — Saturday Jul 4 | Drive to Orlando
+
+- Leave **before 9am** to beat July 4th weekend traffic
+- Hotel breakfast or drive-through coffee
+- ~4 hours to Orlando (Buena Vista Suites)
+
+---
+
+## Open Questions
+- [ ] Confirm kick-off time for Game 32
+- [ ] Dietary requirements for restaurant recommendations
+- [ ] Any specific interests of the 13YO to tailor activities further
