@@ -18,7 +18,8 @@
 
 - **Morning (9am):** Everglades Airboat Tour — ~45 min drive from hotel. Seated in a boat (easy for grandfather), thrilling for the 13YO. Go early before heat and afternoon storms.
 - **Afternoon:** Hotel pool + rest — Florida in July is 32°C+ with near-daily thunderstorms 2–4pm
-- **Evening:** Waterfront/marina dinner near hotel OR Fort Lauderdale water taxi canal cruise (~1 hour, easy for grandfather)
+- **Early evening:** Fort Lauderdale water taxi canal cruise (~1 hour, easy for grandfather)
+- **Evening:** Dinner at cousin's house (Fort Lauderdale)
 
 ---
 
