@@ -2,7 +2,7 @@
 
 ## The Group
 - **Me**: 53 years old
-- **Son**: 13 years old (this is a bar mitzvah celebration trip)
+- **Son**: 12 years old at time of visit (this is a bar mitzvah celebration trip)
 - **Brother**: 43 years old
 - **Father (grandfather)**: 76 years old — mobility is a key planning consideration
 
