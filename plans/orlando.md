@@ -9,6 +9,7 @@
 *Long drive day — keep afternoon light*
 
 - Check in, freshen up, hotel pool
+- **Afternoon (optional):** 🎯 **Shooting Range** — [The Shooting Gallery Range](https://shootinggalleryrange.com/) (~18 km, 18 min drive). After settling in (~15:30), back by 17:30. Confirmed age 10+ with parent. Handgun, rifle, and full-auto machine guns. Walk-ins welcome, passport accepted as ID.
 - **Evening:** Disney Springs (~5 min drive, free entry — no park ticket needed)
   - Dinner, shops, July 4th atmosphere
   - Magic Kingdom fireworks visible at ~9pm

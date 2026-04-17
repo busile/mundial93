@@ -26,6 +26,7 @@
 ## Day 3 — Friday Jul 3 | Game Day
 
 - **Morning:** Fort Lauderdale Beach (~5 km from hotel) — go early (8–10am). Grandfather in shade, son swims.
+- **Morning (optional):** 🎯 **Shooting Range** — [Apex Shooting Center](https://www.apexshootingcenter.com/) (~8 km, 15 min drive). After beach (~10:30am), back by 12:30pm. Confirmed age 12+ with parent. Handgun / rifle / machine gun options.
 - **Afternoon:** Rest at hotel, shower, get into game-day spirit
 - **Pre-game:** Leave hotel 2–3 hours before kick-off. Arrive early for FIFA Fan Zone atmosphere outside the stadium.
 - **Evening:** Game 32 at Hard Rock Stadium
