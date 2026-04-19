@@ -31,15 +31,16 @@
 
 ---
 
-## Day 3 — Monday Jul 6 | Epic Universe
-*Universal's brand-new park (opened May 2025) — the must-do Orlando experience in 2026*
+## Day 3 — Monday Jul 6 | SeaWorld Orlando
+*Best coaster-per-dollar in Orlando — world-class rides without Disney/Universal pricing*
 
-- Arrive at park opening (~9am) — crowds will be heavy, early entry is key
-- **Highlights:** Nintendo World, thrill rides, Monster-verse
+- Arrive at park opening (~9am) — less crowded than Disney/Universal
+- **Highlights:** Mako (hypercoaster), Kraken, Ice Breaker, Manta, Journey to Atlantis water coaster
+- Mix of thrill rides and live animal shows — good variety for the group
 - Full day — expect to stay until evening (7–8pm)
 - Dinner on I-Drive or near hotel on the way back
 
-> **Note:** Buy tickets in advance — Epic Universe will be extremely popular its first full summer
+> **Note:** Buy tickets online in advance (~$80/person vs. ~$200 at Disney/Universal). Outdoor queues — go early before peak afternoon heat.
 
 ---
 
@@ -55,6 +56,6 @@
 ---
 
 ## Open Questions
-- [ ] Epic Universe tickets — book in advance
+- [ ] SeaWorld tickets — book online in advance (~$80/person)
 - [ ] Kelly Park has a small entry fee per vehicle — cash or card accepted
 
