@@ -30,8 +30,8 @@
 - [ ] **Fort Lauderdale Water Taxi** (Thu Jul 2 evening) — recommended to book ahead
 
 ### Orlando (Jul 4–7)
-- [ ] **Epic Universe tickets** (Sun Jul 5) — book well in advance, will be extremely popular in summer 2026
-- [ ] **Andretti Indoor Karting** (Mon Jul 6 afternoon) — book in advance
+- [ ] **SeaWorld tickets** (Mon Jul 6) — book online in advance (~$80/person)
+- [ ] **Andretti Indoor Karting** (Sun Jul 5 afternoon) — book in advance
 
 ### Boston (Jul 7–10)
 - [ ] **Fenway Park tour** (Thu Jul 9 morning) — book in advance, check availability
