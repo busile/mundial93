@@ -14,8 +14,8 @@
 - ✅ **Sanctuary Hotel, Midtown Manhattan** — Fri Jul 10 – Sat Jul 11
 
 ### Cars
-- ✅ **Car 1** — Miami Airport Jul 1 @ 07:00 → Orlando Airport Jul 7 @ 11:00 (meet-and-greet)
-- ✅ **Car 2** — Boston Airport Jul 7 @ 14:30 → LaGuardia Jul 10 @ 17:00
+- ✅ **Car 1** — Miami Airport Jul 1 @ 07:00 → Orlando Airport Jul 7 @ 11:00 (meet-and-greet), 959$, W FFAR Chevrolet Tahoe 5+2 Pax or Similar
+- ✅ **Car 2** — Boston Airport Jul 7 @ 14:30 → LaGuardia Jul 10 @ 17:00, 645$, PG PGAR VW Atlas 7 pax or Similar
 
 ### Game Tickets
 - ✅ **Game 32** — Fri Jul 3, Hard Rock Stadium, Miami Gardens
