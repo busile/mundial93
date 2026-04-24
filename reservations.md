@@ -30,7 +30,7 @@
 - [ ] **Fort Lauderdale Water Taxi** (Thu Jul 2 evening) — recommended to book ahead
 
 ### Orlando (Jul 4–7)
-- [ ] **SeaWorld tickets** (Mon Jul 6) — book online in advance (~$80/person)
+- ✅ **SeaWorld tickets** (Mon Jul 6)
 - [ ] **Andretti Indoor Karting** (Sun Jul 5 afternoon) — book in advance
 
 ### Boston (Jul 7–10)
