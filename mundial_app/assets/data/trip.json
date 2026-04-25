@@ -1,0 +1,799 @@
+{
+  "name": "Mundial 2026 — Bar Mitzvah Trip",
+  "start_date": "2026-07-01",
+  "end_date": "2026-07-11",
+  "destinations": [
+    {
+      "city": "Fort Lauderdale",
+      "label": "Fort Lauderdale / Miami",
+      "date_start": "2026-07-01",
+      "date_end": "2026-07-04",
+      "hotel": {
+        "name": "Hilton Fort Lauderdale Marina",
+        "address": "1881 SE 17th St, Fort Lauderdale, FL 33316",
+        "check_in": "2026-07-01",
+        "check_out": "2026-07-04"
+      },
+      "days": [
+        {
+          "date": "2026-07-01",
+          "day_number": 1,
+          "theme": "Arrival & Recovery",
+          "activities": [
+            {
+              "name": "Hotel check-in & pool",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": null,
+              "location": "Hilton Fort Lauderdale Marina",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Overnight flight from Israel — check in, freshen up, hotel pool. Keep it minimal.",
+              "optional": false,
+              "accessibility_notes": "Pool-level access, loungers available",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Las Olas Boulevard stroll",
+              "time": null,
+              "time_window": "late afternoon",
+              "duration_min": 60,
+              "location": "Las Olas Boulevard, Fort Lauderdale",
+              "distance_km": 1.2,
+              "drive_min": 0,
+              "description": "Walkable from hotel. Shops, galleries, restaurants along the canal.",
+              "optional": false,
+              "accessibility_notes": "Flat, paved walkway — good for grandfather",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner on Las Olas",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "Las Olas Boulevard",
+              "distance_km": 1.2,
+              "drive_min": 0,
+              "description": "Restaurant row — many options, no reservation needed on a Wednesday.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-02",
+          "day_number": 2,
+          "theme": "Everglades & Water Taxi",
+          "activities": [
+            {
+              "name": "Everglades Airboat Tour",
+              "time": "9:00am",
+              "time_window": "morning",
+              "duration_min": 90,
+              "location": "Everglades Holiday Park, 21940 Griffin Rd",
+              "distance_km": 38,
+              "drive_min": 45,
+              "description": "Seated airboat — thrilling and easy for grandfather. Go early before afternoon storms. Book in advance.",
+              "optional": false,
+              "accessibility_notes": "Seated tour — grandfather-friendly. Bring sun hat.",
+              "booking_required": true,
+              "booking_status": "to_book",
+              "is_game_event": false
+            },
+            {
+              "name": "Hotel pool & rest",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 120,
+              "location": "Hilton Fort Lauderdale Marina",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Florida in July: 32°C+ with near-daily thunderstorms 2–4pm. Best to stay in.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Water Taxi Canal Cruise",
+              "time": null,
+              "time_window": "early evening",
+              "duration_min": 60,
+              "location": "Fort Lauderdale Water Taxi Stop",
+              "distance_km": 1.0,
+              "drive_min": 5,
+              "description": "Canal cruise through Fort Lauderdale's waterways. Scenic, easy, grandfather-friendly.",
+              "optional": false,
+              "accessibility_notes": "Seated cruise — step onto/off dock, assistance available",
+              "booking_required": true,
+              "booking_status": "to_book",
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner at cousin's house",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 120,
+              "location": "Fort Lauderdale (private)",
+              "distance_km": null,
+              "drive_min": null,
+              "description": "Family dinner.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-03",
+          "day_number": 3,
+          "theme": "Game Day — Hard Rock Stadium",
+          "activities": [
+            {
+              "name": "Fort Lauderdale Beach",
+              "time": "8:00am",
+              "time_window": "morning",
+              "duration_min": 120,
+              "location": "Fort Lauderdale Beach",
+              "distance_km": 5,
+              "drive_min": 10,
+              "description": "Go early (8–10am) before the heat. Grandfather in shade, son swims.",
+              "optional": false,
+              "accessibility_notes": "Beach chairs and shade available. Parking nearby.",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Apex Shooting Center",
+              "time": "10:30am",
+              "time_window": "morning",
+              "duration_min": 90,
+              "location": "Apex Shooting Center, Fort Lauderdale",
+              "distance_km": 8,
+              "drive_min": 15,
+              "description": "Handgun, rifle, and machine gun options. Age 12+ with parent confirmed. Back by 12:30pm before game-day rest.",
+              "optional": true,
+              "accessibility_notes": "Indoor, air-conditioned",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Hotel rest & game-day prep",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 120,
+              "location": "Hilton Fort Lauderdale Marina",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Rest, shower, get into game-day spirit.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Game 32 — FIFA World Cup 2026",
+              "time": "TBC",
+              "time_window": "evening",
+              "duration_min": 150,
+              "location": "Hard Rock Stadium, Miami Gardens",
+              "distance_km": 40,
+              "drive_min": 45,
+              "description": "Leave hotel 2–3 hours before kick-off. Arrive early for FIFA Fan Zone atmosphere. Kick-off time TBC.",
+              "optional": false,
+              "accessibility_notes": "Stadium has accessible seating — confirm at gate",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": true
+            }
+          ]
+        },
+        {
+          "date": "2026-07-04",
+          "day_number": 4,
+          "theme": "Drive to Orlando",
+          "activities": [
+            {
+              "name": "Depart for Orlando",
+              "time": "9:00am",
+              "time_window": "morning",
+              "duration_min": 240,
+              "location": "Fort Lauderdale → Orlando (I-95 / Florida Turnpike)",
+              "distance_km": 370,
+              "drive_min": 240,
+              "description": "Leave before 9am — July 4th weekend traffic. ~4 hour drive. Hotel breakfast or coffee on the road.",
+              "optional": false,
+              "accessibility_notes": "Plan comfort stops every 1.5 hours for grandfather",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Check in & freshen up",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 60,
+              "location": "Buena Vista Suites, Orlando",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Arrive ~1–2pm. Check in, freshen up, hotel pool.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Shooting Range — The Shooting Gallery",
+              "time": "3:30pm",
+              "time_window": "afternoon",
+              "duration_min": 120,
+              "location": "The Shooting Gallery Range, Orlando",
+              "distance_km": 18,
+              "drive_min": 18,
+              "description": "Handgun, rifle, and full-auto machine guns. Age 10+ with parent confirmed. Walk-ins welcome, passport accepted as ID.",
+              "optional": true,
+              "accessibility_notes": "Indoor, air-conditioned",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Disney Springs & July 4th Fireworks",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 180,
+              "location": "Disney Springs, Orlando",
+              "distance_km": 5,
+              "drive_min": 5,
+              "description": "Free entry — no park ticket needed. Dinner, shops, July 4th atmosphere. Magic Kingdom fireworks visible at ~9pm.",
+              "optional": false,
+              "accessibility_notes": "Flat, well-paved paths. Wheelchair accessible throughout.",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Orlando",
+      "label": "Orlando",
+      "date_start": "2026-07-04",
+      "date_end": "2026-07-07",
+      "hotel": {
+        "name": "Buena Vista Suites",
+        "address": "8203 World Center Dr, Orlando, FL 32821",
+        "check_in": "2026-07-04",
+        "check_out": "2026-07-07"
+      },
+      "days": [
+        {
+          "date": "2026-07-05",
+          "day_number": 5,
+          "theme": "Rock Springs & Karting",
+          "activities": [
+            {
+              "name": "Rock Springs Tubing — Kelly Park",
+              "time": "8:30am",
+              "time_window": "morning",
+              "duration_min": 180,
+              "location": "Kelly Park, 400 E Kelly Park Rd, Apopka, FL",
+              "distance_km": 50,
+              "drive_min": 40,
+              "description": "Leave hotel by 8:30am — park hits capacity by mid-morning. Crystal-clear spring water at 20°C, natural tubing run through the forest. Bring water shoes, sunscreen, waterproof bag.",
+              "optional": false,
+              "accessibility_notes": "Water entry may be challenging — grandfather can watch from shaded benches",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Andretti Indoor Karting",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 90,
+              "location": "Andretti Indoor Karting, International Drive",
+              "distance_km": 20,
+              "drive_min": 20,
+              "description": "High-speed electric karts, competitive racing format. ~1.5 hours. Book in advance.",
+              "optional": false,
+              "accessibility_notes": "Grandfather can watch from viewing area",
+              "booking_required": true,
+              "booking_status": "to_book",
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner on I-Drive",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "International Drive, Orlando",
+              "distance_km": 18,
+              "drive_min": 18,
+              "description": "Plenty of restaurant options near Andretti.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-06",
+          "day_number": 6,
+          "theme": "SeaWorld Orlando",
+          "activities": [
+            {
+              "name": "SeaWorld Orlando",
+              "time": "9:00am",
+              "time_window": "morning",
+              "duration_min": 600,
+              "location": "SeaWorld Orlando, 7007 SeaWorld Dr",
+              "distance_km": 15,
+              "drive_min": 15,
+              "description": "Full day. Must-do rides: Mako (hypercoaster), Kraken, Ice Breaker, Manta, Journey to Atlantis. Mix of thrill rides and live animal shows. Tickets already purchased.",
+              "optional": false,
+              "accessibility_notes": "Coasters require transfer from wheelchair. Shows available from accessible seating. Outdoor queues — go early before peak heat.",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner near hotel",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "Near Buena Vista Suites",
+              "distance_km": 5,
+              "drive_min": 10,
+              "description": "Head back after the park and find dinner near the hotel.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-07",
+          "day_number": 7,
+          "theme": "Fly to Boston",
+          "activities": [
+            {
+              "name": "Hotel breakfast & checkout",
+              "time": null,
+              "time_window": "morning",
+              "duration_min": 60,
+              "location": "Buena Vista Suites",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Early checkout. Hotel breakfast before driving to the airport.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Drop Car 1 — Orlando Airport",
+              "time": "11:00am",
+              "time_window": "morning",
+              "duration_min": 30,
+              "location": "Orlando International Airport (MCO)",
+              "distance_km": 20,
+              "drive_min": 20,
+              "description": "Drop Car 1 by 11:00. Allow extra time for the rental return.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Delta DL1580 — Orlando to Boston",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": null,
+              "location": "Orlando MCO → Boston Logan",
+              "distance_km": null,
+              "drive_min": null,
+              "description": "Fly Delta DL1580 to Boston. Pick up Car 2 at Boston Airport at 14:30.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "Boston",
+      "label": "Boston",
+      "date_start": "2026-07-07",
+      "date_end": "2026-07-10",
+      "hotel": {
+        "name": "Arcadian Hotel",
+        "address": "Boston, MA",
+        "check_in": "2026-07-07",
+        "check_out": "2026-07-10"
+      },
+      "days": [
+        {
+          "date": "2026-07-07",
+          "day_number": 7,
+          "theme": "Arrive Boston",
+          "activities": [
+            {
+              "name": "Pick up Car 2 — Boston Airport",
+              "time": "2:30pm",
+              "time_window": "afternoon",
+              "duration_min": 30,
+              "location": "Boston Logan International Airport",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Pick up Car 2 (VW Atlas 7-pax) at 14:30.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false
+            },
+            {
+              "name": "Check in & light walk",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 60,
+              "location": "Arcadian Hotel, Boston",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Check in, freshen up. Light evening stroll around the hotel neighborhood.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner near hotel",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "Near Arcadian Hotel, Boston",
+              "distance_km": 1,
+              "drive_min": 5,
+              "description": "Low-key first night — find a restaurant near the hotel.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-08",
+          "day_number": 8,
+          "theme": "Flume Gorge Day Trip",
+          "activities": [
+            {
+              "name": "Drive to Franconia Notch, NH",
+              "time": "8:00am",
+              "time_window": "morning",
+              "duration_min": 120,
+              "location": "Franconia Notch State Park, NH",
+              "distance_km": 180,
+              "drive_min": 120,
+              "description": "Leave hotel by 8am — ~2 hour drive north to the White Mountains.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Flume Gorge",
+              "time": "10:00am",
+              "time_window": "morning",
+              "duration_min": 120,
+              "location": "Flume Gorge, Franconia Notch State Park",
+              "distance_km": 180,
+              "drive_min": 0,
+              "description": "Boardwalk trail through a dramatic granite gorge — waterfalls, sheer rock walls. One of the best nature experiences in New England. Small entry fee at the gate.",
+              "optional": false,
+              "accessibility_notes": "Mostly accessible boardwalk — very good for grandfather. Some steps at gorge entrance.",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Cannon Mountain Aerial Tramway",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 60,
+              "location": "Cannon Mountain, Franconia Notch",
+              "distance_km": 3,
+              "drive_min": 5,
+              "description": "Gondola to the summit for panoramic White Mountain views. Fully seated — grandfather-friendly.",
+              "optional": true,
+              "accessibility_notes": "Fully seated gondola — excellent for grandfather",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Dinner in Boston North End",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "North End, Boston (Little Italy)",
+              "distance_km": 175,
+              "drive_min": 120,
+              "description": "Drive back (~2 hours). Dinner in the North End — Boston's best neighborhood for a special dinner.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        },
+        {
+          "date": "2026-07-09",
+          "day_number": 9,
+          "theme": "Game Day — Gillette Stadium",
+          "activities": [
+            {
+              "name": "Fenway Park Tour",
+              "time": null,
+              "time_window": "morning",
+              "duration_min": 90,
+              "location": "Fenway Park, 4 Jersey St, Boston",
+              "distance_km": 5,
+              "drive_min": 10,
+              "description": "Iconic baseball stadium tour — perfect for a sports-themed trip. Book in advance. Go early.",
+              "optional": false,
+              "accessibility_notes": "Accessible tour routes available — confirm when booking",
+              "booking_required": true,
+              "booking_status": "to_book",
+              "is_game_event": false
+            },
+            {
+              "name": "Hotel rest & game-day prep",
+              "time": null,
+              "time_window": "afternoon",
+              "duration_min": 120,
+              "location": "Arcadian Hotel, Boston",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Rest, shower, get into game-day spirit.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Quarter-Final — FIFA World Cup 2026",
+              "time": "TBC",
+              "time_window": "evening",
+              "duration_min": 150,
+              "location": "Gillette Stadium, Foxborough, MA",
+              "distance_km": 50,
+              "drive_min": 45,
+              "description": "Leave hotel 2–3 hours before kick-off. ~45 min drive to Gillette Stadium. Arrive early for FIFA Fan Zone atmosphere. Kick-off time TBC.",
+              "optional": false,
+              "accessibility_notes": "Stadium has accessible seating — confirm at gate",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": true
+            }
+          ]
+        },
+        {
+          "date": "2026-07-10",
+          "day_number": 10,
+          "theme": "Drive to New York",
+          "activities": [
+            {
+              "name": "Depart for New York",
+              "time": "10:00am",
+              "time_window": "morning",
+              "duration_min": 240,
+              "location": "Boston → New York (I-95)",
+              "distance_km": 340,
+              "drive_min": 240,
+              "description": "Leave hotel by 10am — Friday Boston→NY traffic is heavy. Hotel breakfast or coffee on the road.",
+              "optional": false,
+              "accessibility_notes": "Plan comfort stops for grandfather",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Drop Car 2 — LaGuardia Airport",
+              "time": "5:00pm",
+              "time_window": "afternoon",
+              "duration_min": 30,
+              "location": "LaGuardia Airport, New York",
+              "distance_km": 340,
+              "drive_min": 0,
+              "description": "Drop Car 2 by 17:00. Note: El Al LY26 departs from JFK — need taxi from LaGuardia to Sanctuary Hotel, then JFK tomorrow.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Check in — Sanctuary Hotel",
+              "time": null,
+              "time_window": "evening",
+              "duration_min": 60,
+              "location": "Sanctuary Hotel, Midtown Manhattan",
+              "distance_km": 15,
+              "drive_min": 30,
+              "description": "Taxi/Uber from LaGuardia to Sanctuary Hotel, Midtown. Transit night only — no heavy activity planned.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "city": "New York",
+      "label": "New York",
+      "date_start": "2026-07-10",
+      "date_end": "2026-07-11",
+      "hotel": {
+        "name": "Sanctuary Hotel",
+        "address": "132 W 47th St, New York, NY 10036",
+        "check_in": "2026-07-10",
+        "check_out": "2026-07-11"
+      },
+      "days": [
+        {
+          "date": "2026-07-11",
+          "day_number": 11,
+          "theme": "Fly Home",
+          "activities": [
+            {
+              "name": "Hotel breakfast & checkout",
+              "time": null,
+              "time_window": "morning",
+              "duration_min": 60,
+              "location": "Sanctuary Hotel, Midtown Manhattan",
+              "distance_km": 0,
+              "drive_min": 0,
+              "description": "Checkout. Quick breakfast before heading to JFK.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "Taxi to JFK Airport",
+              "time": null,
+              "time_window": "morning",
+              "duration_min": 60,
+              "location": "Sanctuary Hotel → JFK Airport",
+              "distance_km": 25,
+              "drive_min": 45,
+              "description": "Taxi or Uber from Sanctuary Hotel (Midtown) to JFK. Confirm LY26 departure time to plan timing.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false
+            },
+            {
+              "name": "El Al LY26 — New York to Israel",
+              "time": "TBC",
+              "time_window": "morning",
+              "duration_min": null,
+              "location": "JFK International Airport, New York",
+              "distance_km": 25,
+              "drive_min": 0,
+              "description": "Fly home El Al LY26 from JFK to Tel Aviv. Departure time TBC.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "airline": "El Al",
+      "flight_number": "LY17",
+      "origin": "TLV",
+      "destination": "MIA",
+      "origin_label": "Tel Aviv Ben Gurion",
+      "destination_label": "Miami International",
+      "date": "2026-07-01",
+      "departure_time": null,
+      "arrival_time": "07:00",
+      "notes": "Meet-and-greet car service (Car 1) waiting on arrival.",
+      "booking_status": "booked"
+    },
+    {
+      "airline": "Delta",
+      "flight_number": "DL1580",
+      "origin": "MCO",
+      "destination": "BOS",
+      "origin_label": "Orlando International",
+      "destination_label": "Boston Logan",
+      "date": "2026-07-07",
+      "departure_time": null,
+      "arrival_time": "14:30",
+      "notes": "Drop Car 1 at MCO by 11:00. Pick up Car 2 at Boston at 14:30.",
+      "booking_status": "booked"
+    },
+    {
+      "airline": "El Al",
+      "flight_number": "LY26",
+      "origin": "JFK",
+      "destination": "TLV",
+      "origin_label": "New York JFK",
+      "destination_label": "Tel Aviv Ben Gurion",
+      "date": "2026-07-11",
+      "departure_time": null,
+      "arrival_time": null,
+      "notes": "Departure time TBC. Need taxi from Sanctuary Hotel (Midtown) to JFK on Jul 11 morning.",
+      "booking_status": "booked"
+    }
+  ],
+  "cars": [
+    {
+      "id": "car1",
+      "pickup_location": "Miami International Airport",
+      "pickup_date": "2026-07-01",
+      "pickup_time": "07:00",
+      "dropoff_location": "Orlando International Airport",
+      "dropoff_date": "2026-07-07",
+      "dropoff_time": "11:00",
+      "vehicle_type": "Chevrolet Tahoe 7-pax or Similar",
+      "cost_usd": 959,
+      "notes": "Meet-and-greet service — car waiting on arrival. Covers Game 32 drive to Hard Rock Stadium."
+    },
+    {
+      "id": "car2",
+      "pickup_location": "Boston Logan Airport",
+      "pickup_date": "2026-07-07",
+      "pickup_time": "14:30",
+      "dropoff_location": "LaGuardia Airport, New York",
+      "dropoff_date": "2026-07-10",
+      "dropoff_time": "17:00",
+      "vehicle_type": "VW Atlas 7-pax or Similar",
+      "cost_usd": 645,
+      "notes": "Covers Quarter-Final drive to Gillette Stadium. Drop at LaGuardia — El Al LY26 departs from JFK."
+    }
+  ]
+}

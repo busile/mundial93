@@ -1,0 +1,72 @@
+class Activity {
+  final String name;
+  final String? time;
+  final String? timeWindow;
+  final int? durationMin;
+  final String location;
+  final double? distanceKm;
+  final int? driveMin;
+  final String description;
+  final bool optional;
+  final String? accessibilityNotes;
+  final bool bookingRequired;
+  final String? bookingStatus;
+  final bool isGameEvent;
+
+  const Activity({
+    required this.name,
+    this.time,
+    this.timeWindow,
+    this.durationMin,
+    required this.location,
+    this.distanceKm,
+    this.driveMin,
+    required this.description,
+    required this.optional,
+    this.accessibilityNotes,
+    required this.bookingRequired,
+    this.bookingStatus,
+    required this.isGameEvent,
+  });
+
+  factory Activity.fromJson(Map<String, dynamic> j) => Activity(
+        name: j['name'] as String,
+        time: j['time'] as String?,
+        timeWindow: j['time_window'] as String?,
+        durationMin: j['duration_min'] as int?,
+        location: j['location'] as String,
+        distanceKm: (j['distance_km'] as num?)?.toDouble(),
+        driveMin: j['drive_min'] as int?,
+        description: j['description'] as String,
+        optional: j['optional'] as bool? ?? false,
+        accessibilityNotes: j['accessibility_notes'] as String?,
+        bookingRequired: j['booking_required'] as bool? ?? false,
+        bookingStatus: j['booking_status'] as String?,
+        isGameEvent: j['is_game_event'] as bool? ?? false,
+      );
+
+  int get sortKey {
+    if (time != null && time != 'TBC') {
+      final t = time!.toLowerCase().replaceAll(' ', '');
+      final isPm = t.contains('pm');
+      final digits = t.replaceAll(RegExp(r'[^0-9:]'), '');
+      final parts = digits.split(':');
+      int hour = int.tryParse(parts[0]) ?? 12;
+      if (isPm && hour != 12) hour += 12;
+      if (!isPm && hour == 12) hour = 0;
+      return hour;
+    }
+    const windows = {
+      'early morning': 1,
+      'morning': 2,
+      'late morning': 3,
+      'midday': 4,
+      'afternoon': 5,
+      'late afternoon': 6,
+      'early evening': 7,
+      'evening': 8,
+      'night': 9,
+    };
+    return windows[timeWindow?.toLowerCase()] ?? 99;
+  }
+}
