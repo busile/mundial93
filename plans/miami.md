@@ -17,6 +17,8 @@
 ## Day 2 — Thursday Jul 2 | Main Activity Day
 
 - **Morning (9am):** Everglades Airboat Tour — ~45 min drive from hotel. Seated in a boat (easy for grandfather), thrilling for the 13YO. Go early before heat and afternoon storms.
+  - Option A (private): [Banana Joe Tours — Private Everglades Airboat Tour](https://bananajoetours.com/private-everglades-airboat-tour-english/)
+  - Option B (private, Fort Lauderdale-based): [Airboat Rides Fort Lauderdale — Captain Wayne](https://www.airboatridesfortlauderdale.com)
 - **Afternoon:** Hotel pool + rest — Florida in July is 32°C+ with near-daily thunderstorms 2–4pm
 - **Early evening:** Fort Lauderdale water taxi canal cruise (~1 hour, easy for grandfather)
 - **Evening:** Dinner at cousin's house (Fort Lauderdale)
