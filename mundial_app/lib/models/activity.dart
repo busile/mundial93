@@ -52,21 +52,23 @@ class Activity {
       final digits = t.replaceAll(RegExp(r'[^0-9:]'), '');
       final parts = digits.split(':');
       int hour = int.tryParse(parts[0]) ?? 12;
+      final int minute = parts.length > 1 ? (int.tryParse(parts[1]) ?? 0) : 0;
       if (isPm && hour != 12) hour += 12;
       if (!isPm && hour == 12) hour = 0;
-      return hour;
+      return hour * 60 + minute;
     }
+    // Approximate minutes-since-midnight for each time window
     const windows = {
-      'early morning': 1,
-      'morning': 2,
-      'late morning': 3,
-      'midday': 4,
-      'afternoon': 5,
-      'late afternoon': 6,
-      'early evening': 7,
-      'evening': 8,
-      'night': 9,
+      'early morning': 5 * 60,
+      'morning':       8 * 60,
+      'late morning':  10 * 60,
+      'midday':        12 * 60,
+      'afternoon':     13 * 60,
+      'late afternoon':16 * 60,
+      'early evening': 17 * 60,
+      'evening':       19 * 60,
+      'night':         21 * 60,
     };
-    return windows[timeWindow?.toLowerCase()] ?? 99;
+    return windows[timeWindow?.toLowerCase()] ?? 99 * 60;
   }
 }
