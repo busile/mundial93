@@ -50,13 +50,13 @@ rows = [
     # Date, Day, City, Hotel, Transport, Activities, Game/Event
     ["Wed Jul 1",  "1",  "Fort Lauderdale", "Hilton FLL Marina",      "Car 1 pickup MIA 07:00",        "Arrive, pool, Las Olas stroll & dinner",                    "✈ El Al LY17 arrives"],
     ["Thu Jul 2",  "2",  "Fort Lauderdale", "Hilton FLL Marina",      "Car 1",                         "Everglades airboat tour · Pool · Water taxi · Cousin dinner","—"],
-    ["Fri Jul 3",  "3",  "Fort Lauderdale", "Hilton FLL Marina",      "Car 1 → Hard Rock (~40 km)",    "Beach (8–10am) · Optional: Apex Shooting Range",            "⚽ GAME 32 — Hard Rock Stadium"],
+    ["Fri Jul 3",  "3",  "Fort Lauderdale", "Hilton FLL Marina",      "Car 1 → Hard Rock (~40 km)",    "Beach (8–10am) · Optional: Apex Shooting Range",            "⚽ GAME 32 — Hard Rock Stadium · KO 18:00 EDT"],
     ["Sat Jul 4",  "4",  "→ Orlando",       "Buena Vista Suites",     "Car 1, depart before 9am (~4h)","Check in · Disney Springs · July 4th fireworks",            "🇺🇸 July 4th"],
     ["Sun Jul 5",  "5",  "Orlando",         "Buena Vista Suites",     "Car 1",                         "Rock Springs tubing (leave 8:30am) · Andretti Karting",     "—"],
     ["Mon Jul 6",  "6",  "Orlando",         "Buena Vista Suites",     "Car 1",                         "SeaWorld Orlando — Mako, Kraken, Ice Breaker",              "—"],
     ["Tue Jul 7",  "7",  "→ Boston",        "Arcadian Hotel",         "Drop Car 1 ORL 11:00 · DL1580 · Pick up Car 2 BOS 14:30", "Arrive, rest, light dinner near hotel", "✈ DL1580 Orlando → Boston"],
     ["Wed Jul 8",  "8",  "Boston",          "Arcadian Hotel",         "Car 2 (~2h north)",             "Flume Gorge day trip · Cannon Mountain tram · North End dinner","—"],
-    ["Thu Jul 9",  "9",  "Boston",          "Arcadian Hotel",         "Car 2 → Gillette (~50 km)",     "Fenway Park tour (morning) · Rest",                         "⚽ QUARTER-FINAL — Gillette Stadium"],
+    ["Thu Jul 9",  "9",  "Boston",          "Arcadian Hotel",         "Car 2 → Gillette (~50 km)",     "Leisure morning · Rest before game",                        "⚽ QUARTER-FINAL — Gillette Stadium · KO 16:00 EDT"],
     ["Fri Jul 10", "10", "→ New York",      "Sanctuary Hotel (NYC)",  "Car 2, depart by 10am · Drop LGA 17:00", "Check in · Midtown Manhattan",             "🚗 Boston → New York"],
     ["Sat Jul 11", "11", "Fly Home",        "—",                      "Taxi Sanctuary → JFK",          "Depart New York",                                           "✈ El Al LY26 → Israel"],
 ]

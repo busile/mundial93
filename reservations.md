@@ -33,9 +33,6 @@
 - ✅ **SeaWorld tickets** (Mon Jul 6)
 - [ ] **Andretti Indoor Karting** (Sun Jul 5 afternoon) — book in advance
 
-### Boston (Jul 7–10)
-- [ ] **Fenway Park tour** (Thu Jul 9 morning) — book in advance, check availability
-
 ### New York (Jul 10–11)
 - [ ] **Jul 11 morning transport** — taxi/Uber from Sanctuary Hotel (Midtown) → JFK. No advance booking needed but confirm LY26 departure time first to plan timing.
 

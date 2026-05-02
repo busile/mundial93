@@ -11,10 +11,10 @@ Flying from **Israel** (El Al flights).
 ---
 
 ## The Games
-| Game | Date | Venue | Notes |
-|------|------|-------|-------|
-| Game 32 | Friday, July 3 | Hard Rock Stadium, Miami Gardens | ~40 km from hotel |
-| Quarter-Final | Thursday, July 9 | Gillette Stadium, Foxborough, MA | ~50 km from Boston hotel |
+| Game | Date | Venue | Kick-off | Notes |
+|------|------|-------|----------|-------|
+| Game 32 | Friday, July 3 | Hard Rock Stadium, Miami Gardens | 18:00 EDT | ~40 km from hotel; leave by 15:30 |
+| Quarter-Final | Thursday, July 9 | Gillette Stadium, Foxborough, MA | 16:00 EDT | ~50 km from Boston hotel; leave by 13:00 |
 
 ---
 

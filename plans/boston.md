@@ -31,12 +31,9 @@
 
 ## Day 3 — Thursday Jul 9 | Game Day
 
-- **Morning:** **Fenway Park Tour** (~1.5 hours) — iconic baseball stadium, great for a sports-themed trip. Book in advance. Go early.
-- **Afternoon:** Rest at hotel, shower, get into game-day spirit
-- **Pre-game:** Leave hotel 2–3 hours before kick-off. ~45 min drive to Gillette Stadium. Arrive early for FIFA Fan Zone atmosphere.
-- **Evening:** Quarter-Final @ Gillette Stadium, Foxborough
-
-> **TO CONFIRM:** Kick-off time for Quarter-Final — affects how much morning time is available
+- **Morning:** Rest at hotel, leisure morning before the game
+- **Pre-game:** Leave hotel by **13:00** — kick-off is **16:00 EDT**. ~50 km drive, arrive early for FIFA Fan Zone.
+- **Afternoon/Evening:** Quarter-Final @ Gillette Stadium, Foxborough (16:00 EDT)
 
 ---
 
@@ -54,7 +51,5 @@
 
 ## Open Questions
 - [ ] Whale watching vs kayaking — decide before booking
-- [ ] Confirm kick-off time for Quarter-Final
-- [ ] Fenway Park tour — check availability and book in advance
 - [ ] Whale watching — book in advance if chosen (fills up in summer)
 
