@@ -5,6 +5,7 @@ class Hotel {
   final String checkOut;
   final String? url;
   final String? mapsUrl;
+  final String? wazeUrl;
 
   const Hotel({
     required this.name,
@@ -13,6 +14,7 @@ class Hotel {
     required this.checkOut,
     this.url,
     this.mapsUrl,
+    this.wazeUrl,
   });
 
   factory Hotel.fromJson(Map<String, dynamic> j) => Hotel(
@@ -22,5 +24,6 @@ class Hotel {
         checkOut: j['check_out'] as String,
         url: j['url'] as String?,
         mapsUrl: j['maps_url'] as String?,
+        wazeUrl: j['waze_url'] as String?,
       );
 }

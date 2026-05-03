@@ -14,7 +14,8 @@
         "check_in": "2026-07-01",
         "check_out": "2026-07-04",
         "url": "https://www.hilton.com/en/hotels/fllgrhh-hilton-fort-lauderdale-marina/",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=1881+SE+17th+St+Fort+Lauderdale+FL+33316"
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=1881+SE+17th+St+Fort+Lauderdale+FL+33316",
+        "waze_url": "https://waze.com/ul?q=1881+SE+17th+St+Fort+Lauderdale+FL+33316"
       },
       "days": [
         {
@@ -283,7 +284,8 @@
         "check_in": "2026-07-04",
         "check_out": "2026-07-07",
         "url": "https://www.buenavistasuites.com/",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=8203+World+Center+Dr+Orlando+FL+32821"
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=8203+World+Center+Dr+Orlando+FL+32821",
+        "waze_url": "https://waze.com/ul?q=8203+World+Center+Dr+Orlando+FL+32821"
       },
       "days": [
         {
@@ -440,7 +442,8 @@
         "check_in": "2026-07-07",
         "check_out": "2026-07-10",
         "url": "https://www.arcadianhotel.com/",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=Arcadian+Hotel+Brookline+Boston+MA"
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=Arcadian+Hotel+Brookline+Boston+MA",
+        "waze_url": "https://waze.com/ul?q=Arcadian+Hotel+Brookline+Boston+MA"
       },
       "days": [
         {
@@ -664,7 +667,8 @@
         "check_in": "2026-07-10",
         "check_out": "2026-07-11",
         "url": "https://www.sanctuaryhotelnyc.com/",
-        "maps_url": "https://www.google.com/maps/search/?api=1&query=132+W+47th+St+New+York+NY+10036"
+        "maps_url": "https://www.google.com/maps/search/?api=1&query=132+W+47th+St+New+York+NY+10036",
+        "waze_url": "https://waze.com/ul?q=132+W+47th+St+New+York+NY+10036"
       },
       "days": [
         {

@@ -41,19 +41,15 @@ class DestinationHeader extends StatelessWidget {
           const SizedBox(height: 4),
           Row(children: [
             if (hotel.url != null) ...[
-              _LinkButton(
-                icon: Icons.language,
-                label: 'Website',
-                url: hotel.url!,
-              ),
+              _LinkButton(icon: Icons.language, label: 'Website', url: hotel.url!),
+              const SizedBox(width: 12),
+            ],
+            if (hotel.wazeUrl != null) ...[
+              _LinkButton(icon: Icons.navigation_outlined, label: 'Waze', url: hotel.wazeUrl!),
               const SizedBox(width: 12),
             ],
             if (hotel.mapsUrl != null)
-              _LinkButton(
-                icon: Icons.map_outlined,
-                label: 'Map',
-                url: hotel.mapsUrl!,
-              ),
+              _LinkButton(icon: Icons.map_outlined, label: 'Map', url: hotel.mapsUrl!),
           ]),
         ],
       ),
