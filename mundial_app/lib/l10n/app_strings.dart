@@ -23,7 +23,7 @@ class S {
 
   String get appTitle => _t(
         'Mundial 93 - Mattan\'s official Bar-Mitzvah app',
-        'מונדיאל 93 - האפליקציה השרמית של הבר-מצווה של מתן',
+        'מונדיאל 93 - האפליקציה הרשמית של הבר-מצווה של מתן',
       );
 
   String get itinerary => _t('Itinerary', 'מסלול');
