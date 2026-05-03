@@ -32,49 +32,56 @@ class DayScreen extends ConsumerWidget {
         final prevDay = idx > 0 ? allDays[idx - 1] : null;
         final nextDay = idx < allDays.length - 1 ? allDays[idx + 1] : null;
 
-        return CustomScrollView(
-          slivers: [
-            SliverAppBar(
-              automaticallyImplyLeading: false,
-              pinned: true,
-              backgroundColor: color,
-              foregroundColor: Colors.white,
-              title: Text(s.dayHeader(day.dayNumber, day.date)),
-              expandedHeight: 80,
-              flexibleSpace: FlexibleSpaceBar(
-                background: Container(
-                  color: color,
-                  alignment: s.isHe ? Alignment.bottomRight : Alignment.bottomLeft,
-                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-                  child: Text(theme,
-                      style: TextStyle(
-                          color: Colors.white.withValues(alpha: 0.9),
-                          fontSize: 15)),
+        return Stack(
+          children: [
+            CustomScrollView(
+              slivers: [
+                SliverAppBar(
+                  automaticallyImplyLeading: false,
+                  pinned: true,
+                  backgroundColor: color,
+                  foregroundColor: Colors.white,
+                  title: Text(s.dayHeader(day.dayNumber, day.date)),
+                  expandedHeight: 80,
+                  flexibleSpace: FlexibleSpaceBar(
+                    background: Container(
+                      color: color,
+                      alignment: s.isHe ? Alignment.bottomRight : Alignment.bottomLeft,
+                      padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                      child: Text(theme,
+                          style: TextStyle(
+                              color: Colors.white.withValues(alpha: 0.9),
+                              fontSize: 15)),
+                    ),
+                  ),
                 ),
-              ),
+                SliverList(
+                  delegate: SliverChildBuilderDelegate(
+                    (ctx, i) {
+                      if (i < activities.length) {
+                        return Column(children: [
+                          ActivityTile(activities[i]),
+                          const Divider(height: 1, indent: 98),
+                        ]);
+                      }
+                      return null;
+                    },
+                    childCount: activities.length,
+                  ),
+                ),
+                const SliverToBoxAdapter(child: SizedBox(height: 72)),
+              ],
             ),
-            SliverList(
-              delegate: SliverChildBuilderDelegate(
-                (ctx, i) {
-                  if (i < activities.length) {
-                    return Column(children: [
-                      ActivityTile(activities[i]),
-                      const Divider(height: 1, indent: 98),
-                    ]);
-                  }
-                  return null;
-                },
-                childCount: activities.length,
-              ),
-            ),
-            SliverToBoxAdapter(
+            Positioned(
+              left: 0,
+              right: 0,
+              bottom: 0,
               child: _DayNavBar(
                 prevDay: prevDay,
                 nextDay: nextDay,
                 color: color,
               ),
             ),
-            const SliverToBoxAdapter(child: SizedBox(height: 24)),
           ],
         );
       },
@@ -91,8 +98,11 @@ class _DayNavBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final s = S.of(context);
-    return Column(
-      children: [
+    return ColoredBox(
+      color: Theme.of(context).scaffoldBackgroundColor,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
         const Divider(height: 1),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
@@ -126,6 +136,7 @@ class _DayNavBar extends StatelessWidget {
           ),
         ),
       ],
+      ),
     );
   }
 }
