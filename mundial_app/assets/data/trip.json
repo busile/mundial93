@@ -814,8 +814,8 @@
       "destination_label": "Miami International",
       "date": "2026-07-01",
       "departure_time": null,
-      "arrival_time": "07:00",
-      "notes": "Meet-and-greet car service (Car 1) waiting on arrival.",
+      "arrival_time": "06:30",
+      "notes": "Arrives 06:30. Meet-and-greet car service (Car 1) waiting on arrival.",
       "booking_status": "booked"
     },
     {
