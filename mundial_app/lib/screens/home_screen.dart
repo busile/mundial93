@@ -26,9 +26,9 @@ class HomeScreen extends ConsumerWidget {
                   onPressed: () => context.pop(),
                 )
               : null,
-          title: const Text(
-            'Mundial 2026',
-            style: TextStyle(fontWeight: FontWeight.bold, fontSize: 18),
+          title: Text(
+            s.appTitle,
+            style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 14),
           ),
           centerTitle: false,
           actions: [

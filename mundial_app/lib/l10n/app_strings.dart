@@ -21,6 +21,11 @@ class S {
 
   String _t(String en, String he) => _he ? he : en;
 
+  String get appTitle => _t(
+        'Mundial 93 - Mattan\'s official Bar-Mitzvah app',
+        'מונדיאל 93 - האפליקציה השרמית של הבר-מצווה של מתן',
+      );
+
   String get itinerary => _t('Itinerary', 'מסלול');
   String get logistics => _t('Logistics', 'לוגיסטיקה');
   String get flights => _t('Flights', 'טיסות');
