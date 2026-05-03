@@ -200,7 +200,7 @@
               "drive_min": 15,
               "description": "Handgun, rifle, and machine gun options. Age 12+ with parent confirmed. Back by 12:30pm before game-day rest.",
               "description_he": "אקדח, רובה ומקלע. מאושר לגיל 12+ עם הורה. חזרה עד 12:30 לפני מנוחה ביום המשחק.",
-              "optional": true,
+              "optional": false,
               "accessibility_notes": "Indoor, air-conditioned",
               "accessibility_notes_he": "פנימי, ממוזג",
               "booking_required": false,
