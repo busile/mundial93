@@ -4,12 +4,14 @@ class Day {
   final String date;
   final int dayNumber;
   final String theme;
+  final String? themeHe;
   final List<Activity> activities;
 
   const Day({
     required this.date,
     required this.dayNumber,
     required this.theme,
+    this.themeHe,
     required this.activities,
   });
 
@@ -21,6 +23,7 @@ class Day {
         date: j['date'] as String,
         dayNumber: j['day_number'] as int,
         theme: j['theme'] as String,
+        themeHe: j['theme_he'] as String?,
         activities: (j['activities'] as List<dynamic>)
             .map((a) => Activity.fromJson(a as Map<String, dynamic>))
             .toList(),

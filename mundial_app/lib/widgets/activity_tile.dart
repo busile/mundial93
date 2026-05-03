@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../l10n/app_strings.dart';
 import '../models/activity.dart';
 import 'accessibility_note.dart';
 import 'optional_badge.dart';
@@ -19,6 +20,12 @@ class _ActivityTileState extends State<ActivityTile> {
   @override
   Widget build(BuildContext context) {
     final a = widget.activity;
+    final s = S.of(context);
+    final name = s.isHe ? (a.nameHe ?? a.name) : a.name;
+    final desc = s.isHe ? (a.descriptionHe ?? a.description) : a.description;
+    final accessNote = s.isHe
+        ? (a.accessibilityNotesHe ?? a.accessibilityNotes)
+        : a.accessibilityNotes;
     return InkWell(
       onTap: () => setState(() => _expanded = !_expanded),
       child: Padding(
@@ -35,7 +42,7 @@ class _ActivityTileState extends State<ActivityTile> {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(a.name,
+                        child: Text(name,
                             style: const TextStyle(
                                 fontWeight: FontWeight.w600, fontSize: 14)),
                       ),
@@ -60,18 +67,17 @@ class _ActivityTileState extends State<ActivityTile> {
                       padding: const EdgeInsets.only(top: 3),
                       child: Row(children: [
                         if (a.wazeUrl != null) ...[
-                          _NavLink(icon: Icons.navigation_outlined, label: 'Waze', url: a.wazeUrl!),
+                          _NavLink(icon: Icons.navigation_outlined, label: s.waze, url: a.wazeUrl!),
                           const SizedBox(width: 10),
                         ],
                         if (a.mapsUrl != null)
-                          _NavLink(icon: Icons.map_outlined, label: 'Map', url: a.mapsUrl!),
+                          _NavLink(icon: Icons.map_outlined, label: s.map, url: a.mapsUrl!),
                       ]),
                     ),
-                  if (a.accessibilityNotes != null)
-                    AccessibilityNote(a.accessibilityNotes!),
+                  if (accessNote != null) AccessibilityNote(accessNote),
                   if (_expanded) ...[
                     const SizedBox(height: 6),
-                    Text(a.description,
+                    Text(desc,
                         style: const TextStyle(
                             fontSize: 13, color: Color(0xFF424242))),
                     if (a.driveMin != null)
@@ -81,7 +87,7 @@ class _ActivityTileState extends State<ActivityTile> {
                           const Icon(Icons.directions_car,
                               size: 13, color: Color(0xFF9E9E9E)),
                           const SizedBox(width: 4),
-                          Text('~${a.driveMin} min drive',
+                          Text(s.driveMin(a.driveMin!),
                               style: const TextStyle(
                                   fontSize: 11, color: Color(0xFF9E9E9E))),
                           if (a.distanceKm != null) ...[
@@ -94,10 +100,10 @@ class _ActivityTileState extends State<ActivityTile> {
                         ]),
                       ),
                     if (a.bookingStatus == 'booked')
-                      _chip('Booked ✓', Colors.green.shade700,
+                      _chip(s.booked, Colors.green.shade700,
                           Colors.green.shade50),
                     if (a.bookingStatus == 'to_book')
-                      _chip('Book in advance', Colors.orange.shade700,
+                      _chip(s.bookInAdvance, Colors.orange.shade700,
                           Colors.orange.shade50),
                   ],
                   Align(

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import '../l10n/app_strings.dart';
 import '../providers/trip_provider.dart';
 import '../widgets/car_card.dart';
 import '../widgets/flight_card.dart';
@@ -12,6 +13,7 @@ class LogisticsScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final tripAsync = ref.watch(tripProvider);
+    final s = S.of(context);
     return tripAsync.when(
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (e, _) => Center(child: Text('Error: $e')),
@@ -21,12 +23,12 @@ class LogisticsScreen extends ConsumerWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                const SectionHeader('Flights'),
+                SectionHeader(s.flights),
                 ...trip.flights.map(FlightCard.new),
-                const SectionHeader('Hotels'),
+                SectionHeader(s.hotels),
                 ...trip.destinations.map((d) =>
                     HotelCard(hotel: d.hotel, city: d.city)),
-                const SectionHeader('Car Rentals'),
+                SectionHeader(s.carRentals),
                 ...trip.cars.map(CarCard.new),
                 const SizedBox(height: 40),
               ],

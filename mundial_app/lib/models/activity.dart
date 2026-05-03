@@ -1,5 +1,6 @@
 class Activity {
   final String name;
+  final String? nameHe;
   final String? time;
   final String? timeWindow;
   final int? durationMin;
@@ -7,8 +8,10 @@ class Activity {
   final double? distanceKm;
   final int? driveMin;
   final String description;
+  final String? descriptionHe;
   final bool optional;
   final String? accessibilityNotes;
+  final String? accessibilityNotesHe;
   final bool bookingRequired;
   final String? bookingStatus;
   final bool isGameEvent;
@@ -17,6 +20,7 @@ class Activity {
 
   const Activity({
     required this.name,
+    this.nameHe,
     this.time,
     this.timeWindow,
     this.durationMin,
@@ -24,8 +28,10 @@ class Activity {
     this.distanceKm,
     this.driveMin,
     required this.description,
+    this.descriptionHe,
     required this.optional,
     this.accessibilityNotes,
+    this.accessibilityNotesHe,
     required this.bookingRequired,
     this.bookingStatus,
     required this.isGameEvent,
@@ -35,6 +41,7 @@ class Activity {
 
   factory Activity.fromJson(Map<String, dynamic> j) => Activity(
         name: j['name'] as String,
+        nameHe: j['name_he'] as String?,
         time: j['time'] as String?,
         timeWindow: j['time_window'] as String?,
         durationMin: j['duration_min'] as int?,
@@ -42,8 +49,10 @@ class Activity {
         distanceKm: (j['distance_km'] as num?)?.toDouble(),
         driveMin: j['drive_min'] as int?,
         description: j['description'] as String,
+        descriptionHe: j['description_he'] as String?,
         optional: j['optional'] as bool? ?? false,
         accessibilityNotes: j['accessibility_notes'] as String?,
+        accessibilityNotesHe: j['accessibility_notes_he'] as String?,
         bookingRequired: j['booking_required'] as bool? ?? false,
         bookingStatus: j['booking_status'] as String?,
         isGameEvent: j['is_game_event'] as bool? ?? false,
@@ -63,7 +72,6 @@ class Activity {
       if (!isPm && hour == 12) hour = 0;
       return hour * 60 + minute;
     }
-    // Approximate minutes-since-midnight for each time window
     const windows = {
       'early morning': 5 * 60,
       'morning':       8 * 60,

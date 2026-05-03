@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../app_theme.dart';
+import '../l10n/app_strings.dart';
 import '../providers/trip_provider.dart';
 import '../widgets/activity_tile.dart';
 
@@ -11,6 +12,7 @@ class DayScreen extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final tripAsync = ref.watch(tripProvider);
+    final s = S.of(context);
     return tripAsync.when(
       loading: () => const Center(child: CircularProgressIndicator()),
       error: (e, _) => Center(child: Text('Error: $e')),
@@ -23,6 +25,7 @@ class DayScreen extends ConsumerWidget {
             orElse: () => trip.destinations.first);
         final color = cityColor(dest.city);
         final activities = day.sortedActivities;
+        final theme = s.isHe ? (day.themeHe ?? day.theme) : day.theme;
 
         return CustomScrollView(
           slivers: [
@@ -31,14 +34,14 @@ class DayScreen extends ConsumerWidget {
               pinned: true,
               backgroundColor: color,
               foregroundColor: Colors.white,
-              title: Text('Day ${day.dayNumber} · ${_fmtDate(day.date)}'),
+              title: Text(s.dayHeader(day.dayNumber, day.date)),
               expandedHeight: 80,
               flexibleSpace: FlexibleSpaceBar(
                 background: Container(
                   color: color,
-                  alignment: Alignment.bottomLeft,
+                  alignment: s.isHe ? Alignment.bottomRight : Alignment.bottomLeft,
                   padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-                  child: Text(day.theme,
+                  child: Text(theme,
                       style: TextStyle(
                           color: Colors.white.withValues(alpha: 0.9),
                           fontSize: 15)),
@@ -63,15 +66,5 @@ class DayScreen extends ConsumerWidget {
         );
       },
     );
-  }
-
-  String _fmtDate(String iso) {
-    final d = DateTime.parse(iso);
-    const months = [
-      '', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
-    ];
-    const days = ['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-    return '${days[d.weekday]} ${months[d.month]} ${d.day}';
   }
 }

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../app_theme.dart';
+import '../l10n/app_strings.dart';
 import '../models/destination.dart';
 
 class DestinationHeader extends StatelessWidget {
@@ -9,8 +10,10 @@ class DestinationHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context);
     final color = cityColor(destination.city);
     final hotel = destination.hotel;
+    final label = s.isHe ? (destination.labelHe ?? destination.label) : destination.label;
     return Container(
       width: double.infinity,
       color: color,
@@ -18,14 +21,14 @@ class DestinationHeader extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(destination.label,
+          Text(label,
               style: const TextStyle(
                   color: Colors.white,
                   fontSize: 18,
                   fontWeight: FontWeight.bold)),
           const SizedBox(height: 2),
           Text(
-            '${_fmt(destination.dateStart)} – ${_fmt(destination.dateEnd)}',
+            '${s.fmtShort(destination.dateStart)} – ${s.fmtShort(destination.dateEnd)}',
             style: TextStyle(
                 color: Colors.white.withValues(alpha: 0.85), fontSize: 13),
           ),
@@ -41,28 +44,19 @@ class DestinationHeader extends StatelessWidget {
           const SizedBox(height: 4),
           Row(children: [
             if (hotel.url != null) ...[
-              _LinkButton(icon: Icons.language, label: 'Website', url: hotel.url!),
+              _LinkButton(icon: Icons.language, label: s.website, url: hotel.url!),
               const SizedBox(width: 12),
             ],
             if (hotel.wazeUrl != null) ...[
-              _LinkButton(icon: Icons.navigation_outlined, label: 'Waze', url: hotel.wazeUrl!),
+              _LinkButton(icon: Icons.navigation_outlined, label: s.waze, url: hotel.wazeUrl!),
               const SizedBox(width: 12),
             ],
             if (hotel.mapsUrl != null)
-              _LinkButton(icon: Icons.map_outlined, label: 'Map', url: hotel.mapsUrl!),
+              _LinkButton(icon: Icons.map_outlined, label: s.map, url: hotel.mapsUrl!),
           ]),
         ],
       ),
     );
-  }
-
-  String _fmt(String iso) {
-    final d = DateTime.parse(iso);
-    const months = [
-      '', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
-    ];
-    return '${months[d.month]} ${d.day}';
   }
 }
 
@@ -83,7 +77,7 @@ class _LinkButton extends StatelessWidget {
           Icon(icon, color: Colors.white.withValues(alpha: 0.9), size: 12),
           const SizedBox(width: 3),
           Text(label,
-              style: TextStyle(
+              style: const TextStyle(
                 color: Colors.white,
                 fontSize: 12,
                 decoration: TextDecoration.underline,

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../app_theme.dart';
+import '../l10n/app_strings.dart';
 import '../models/day.dart';
 import '../models/destination.dart';
 
@@ -17,8 +18,10 @@ class DayCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context);
     final color = cityColor(destination.city);
     final hasGame = day.activities.any((a) => a.isGameEvent);
+    final theme = s.isHe ? (day.themeHe ?? day.theme) : day.theme;
     return InkWell(
       onTap: onTap,
       child: Container(
@@ -51,10 +54,10 @@ class DayCard extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(_fmtDate(day.date),
+                  Text(s.fmtWeekdayShort(day.date),
                       style: const TextStyle(
                           fontSize: 12, color: Color(0xFF757575))),
-                  Text(day.theme,
+                  Text(theme,
                       style: const TextStyle(
                           fontSize: 14, fontWeight: FontWeight.w600)),
                 ],
@@ -70,15 +73,5 @@ class DayCard extends StatelessWidget {
         ),
       ),
     );
-  }
-
-  String _fmtDate(String iso) {
-    final d = DateTime.parse(iso);
-    const days = ['', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
-    const months = [
-      '', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
-    ];
-    return '${days[d.weekday]}, ${months[d.month]} ${d.day}';
   }
 }

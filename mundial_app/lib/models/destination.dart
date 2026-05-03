@@ -4,6 +4,7 @@ import 'hotel.dart';
 class Destination {
   final String city;
   final String label;
+  final String? labelHe;
   final String dateStart;
   final String dateEnd;
   final Hotel hotel;
@@ -12,6 +13,7 @@ class Destination {
   const Destination({
     required this.city,
     required this.label,
+    this.labelHe,
     required this.dateStart,
     required this.dateEnd,
     required this.hotel,
@@ -21,6 +23,7 @@ class Destination {
   factory Destination.fromJson(Map<String, dynamic> j) => Destination(
         city: j['city'] as String,
         label: j['label'] as String,
+        labelHe: j['label_he'] as String?,
         dateStart: j['date_start'] as String,
         dateEnd: j['date_end'] as String,
         hotel: Hotel.fromJson(j['hotel'] as Map<String, dynamic>),

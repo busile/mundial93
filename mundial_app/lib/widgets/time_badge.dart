@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../l10n/app_strings.dart';
 
 class TimeBadge extends StatelessWidget {
   final String? time;
@@ -7,14 +8,15 @@ class TimeBadge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context);
     final label = time != null && time != 'TBC'
         ? time!
         : timeWindow != null
-            ? _capitalize(timeWindow!)
+            ? s.translateTimeWindow(timeWindow)
             : null;
     final isExact = time != null && time != 'TBC';
 
-    if (label == null) return const SizedBox(width: 70);
+    if (label == null || label.isEmpty) return const SizedBox(width: 70);
 
     return Container(
       width: 70,
@@ -43,7 +45,4 @@ class TimeBadge extends StatelessWidget {
       ),
     );
   }
-
-  String _capitalize(String s) =>
-      s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
 }

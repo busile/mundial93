@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../app_theme.dart';
+import '../l10n/app_strings.dart';
 import '../models/hotel.dart';
 
 class HotelCard extends StatelessWidget {
@@ -9,6 +10,7 @@ class HotelCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final s = S.of(context);
     final color = cityColor(city);
     return Card(
       margin: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
@@ -42,7 +44,7 @@ class HotelCard extends StatelessWidget {
                               fontSize: 12, color: Color(0xFF757575))),
                     const SizedBox(height: 4),
                     Text(
-                        '${_fmt(hotel.checkIn)} → ${_fmt(hotel.checkOut)}',
+                        '${s.fmtShort(hotel.checkIn)} → ${s.fmtShort(hotel.checkOut)}',
                         style: const TextStyle(
                             fontSize: 12, color: Color(0xFF424242))),
                   ],
@@ -53,14 +55,5 @@ class HotelCard extends StatelessWidget {
         ),
       ),
     );
-  }
-
-  String _fmt(String iso) {
-    final d = DateTime.parse(iso);
-    const months = [
-      '', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-      'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'
-    ];
-    return '${months[d.month]} ${d.day}';
   }
 }
