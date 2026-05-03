@@ -150,16 +150,18 @@
               "time": null,
               "time_window": "evening",
               "duration_min": 120,
-              "location": "Fort Lauderdale (private)",
-              "distance_km": null,
-              "drive_min": null,
-              "description": "Family dinner.",
-              "description_he": "ארוחת ערב משפחתית.",
+              "location": "1265 Seagull Terrace, Hollywood, FL 33019",
+              "distance_km": 12,
+              "drive_min": 15,
+              "description": "Family dinner at cousin's house — 1265 Seagull Terrace, Hollywood, FL 33019.",
+              "description_he": "ארוחת ערב משפחתית אצל הדוד — 1265 Seagull Terrace, Hollywood, FL 33019.",
               "optional": false,
               "accessibility_notes": null,
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=1265+Seagull+Terrace+Hollywood+FL+33019",
+              "waze_url": "https://waze.com/ul?q=1265+Seagull+Terrace+Hollywood+FL+33019"
             }
           ]
         },
