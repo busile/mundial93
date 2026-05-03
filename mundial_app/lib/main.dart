@@ -17,9 +17,9 @@ final _router = GoRouter(
           builder: (ctx, state) => const ItineraryScreen(),
           routes: [
             GoRoute(
-              path: 'day/:date',
-              builder: (ctx, state) =>
-                  DayScreen(date: state.pathParameters['date']!),
+              path: 'day/:dayNumber',
+              builder: (ctx, state) => DayScreen(
+                  dayNumber: int.parse(state.pathParameters['dayNumber']!)),
             ),
           ],
         ),

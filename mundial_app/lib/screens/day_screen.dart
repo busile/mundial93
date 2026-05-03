@@ -8,8 +8,8 @@ import '../providers/trip_provider.dart';
 import '../widgets/activity_tile.dart';
 
 class DayScreen extends ConsumerWidget {
-  final String date;
-  const DayScreen({super.key, required this.date});
+  final int dayNumber;
+  const DayScreen({super.key, required this.dayNumber});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -20,10 +20,10 @@ class DayScreen extends ConsumerWidget {
       error: (e, _) => Center(child: Text('Error: $e')),
       data: (trip) {
         final allDays = trip.allDays;
-        final idx = allDays.indexWhere((d) => d.date == date);
+        final idx = allDays.indexWhere((d) => d.dayNumber == dayNumber);
         final day = idx >= 0 ? allDays[idx] : allDays.first;
         final dest = trip.destinations.firstWhere(
-            (d) => d.days.any((dy) => dy.date == date),
+            (d) => d.days.any((dy) => dy.dayNumber == dayNumber),
             orElse: () => trip.destinations.first);
         final color = cityColor(dest.city);
         final activities = day.sortedActivities;
@@ -116,7 +116,7 @@ class _DayNavBar extends StatelessWidget {
                         isNext: false,
                         color: color,
                         s: s,
-                        onTap: () => context.go('/day/${prevDay!.date}'),
+                        onTap: () => context.go('/day/${prevDay!.dayNumber}'),
                       )
                     : const SizedBox(),
               ),
@@ -128,7 +128,7 @@ class _DayNavBar extends StatelessWidget {
                         isNext: true,
                         color: color,
                         s: s,
-                        onTap: () => context.go('/day/${nextDay!.date}'),
+                        onTap: () => context.go('/day/${nextDay!.dayNumber}'),
                       )
                     : const SizedBox(),
               ),
