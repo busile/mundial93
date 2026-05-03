@@ -44,7 +44,7 @@ Flying from **Israel** (El Al flights).
 - **Orlando → Boston**: Drop Car 1 at Orlando Airport by 11:00, fly DL1580, pick up Car 2 at Boston Airport at 14:30
 - **Quarter-Final transport**: Drive from Boston hotel → Gillette Stadium, Foxborough (~30 miles) — covered by Car 2
 - **Boston → NY**: Drive on Friday Jul 10 — drop Car 2 at LaGuardia by 17:00. Friday traffic is heavy; leave Boston by 10-11am
-- **LaGuardia → JFK**: El Al LY26 departs from JFK (not LaGuardia). Need taxi/Uber from LaGuardia to Sanctuary Hotel (Midtown), then JFK on Jul 11 morning
+- **LaGuardia → JFK**: El Al LY26 departs JFK at 23:55 on Jul 11. Need taxi/Uber from LaGuardia to Sanctuary Hotel (Midtown), then leave for JFK ~21:30
 - **Car 1 pickup at 07:00**: Meet-and-greet service — car will be waiting on arrival, no timing issue
 
 ---
