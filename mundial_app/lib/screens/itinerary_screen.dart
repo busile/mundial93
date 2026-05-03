@@ -31,11 +31,6 @@ class ItineraryScreen extends ConsumerWidget {
 
         return CustomScrollView(
           slivers: [
-            const SliverAppBar(
-              pinned: true,
-              title: Text('Mundial 2026'),
-              centerTitle: false,
-            ),
             SliverList(
               delegate: SliverChildBuilderDelegate(
                 (ctx, i) {

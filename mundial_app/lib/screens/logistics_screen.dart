@@ -17,11 +17,6 @@ class LogisticsScreen extends ConsumerWidget {
       error: (e, _) => Center(child: Text('Error: $e')),
       data: (trip) => CustomScrollView(
         slivers: [
-          const SliverAppBar(
-            pinned: true,
-            title: Text('Logistics'),
-            centerTitle: false,
-          ),
           SliverToBoxAdapter(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,

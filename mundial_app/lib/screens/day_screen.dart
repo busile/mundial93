@@ -12,8 +12,8 @@ class DayScreen extends ConsumerWidget {
   Widget build(BuildContext context, WidgetRef ref) {
     final tripAsync = ref.watch(tripProvider);
     return tripAsync.when(
-      loading: () => const Scaffold(body: Center(child: CircularProgressIndicator())),
-      error: (e, _) => Scaffold(body: Center(child: Text('Error: $e'))),
+      loading: () => const Center(child: CircularProgressIndicator()),
+      error: (e, _) => Center(child: Text('Error: $e')),
       data: (trip) {
         final allDays = trip.allDays;
         final day = allDays.firstWhere((d) => d.date == date,
@@ -24,43 +24,42 @@ class DayScreen extends ConsumerWidget {
         final color = cityColor(dest.city);
         final activities = day.sortedActivities;
 
-        return Scaffold(
-          body: CustomScrollView(
-            slivers: [
-              SliverAppBar(
-                pinned: true,
-                backgroundColor: color,
-                foregroundColor: Colors.white,
-                title: Text('Day ${day.dayNumber} · ${_fmtDate(day.date)}'),
-                expandedHeight: 100,
-                flexibleSpace: FlexibleSpaceBar(
-                  background: Container(
-                    color: color,
-                    alignment: Alignment.bottomLeft,
-                    padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
-                    child: Text(day.theme,
-                        style: TextStyle(
-                            color: Colors.white.withValues(alpha: 0.9),
-                            fontSize: 15)),
-                  ),
+        return CustomScrollView(
+          slivers: [
+            SliverAppBar(
+              automaticallyImplyLeading: false,
+              pinned: true,
+              backgroundColor: color,
+              foregroundColor: Colors.white,
+              title: Text('Day ${day.dayNumber} · ${_fmtDate(day.date)}'),
+              expandedHeight: 80,
+              flexibleSpace: FlexibleSpaceBar(
+                background: Container(
+                  color: color,
+                  alignment: Alignment.bottomLeft,
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
+                  child: Text(day.theme,
+                      style: TextStyle(
+                          color: Colors.white.withValues(alpha: 0.9),
+                          fontSize: 15)),
                 ),
               ),
-              SliverList(
-                delegate: SliverChildBuilderDelegate(
-                  (ctx, i) {
-                    if (i < activities.length) {
-                      return Column(children: [
-                        ActivityTile(activities[i]),
-                        const Divider(height: 1, indent: 98),
-                      ]);
-                    }
-                    return const SizedBox(height: 40);
-                  },
-                  childCount: activities.length + 1,
-                ),
+            ),
+            SliverList(
+              delegate: SliverChildBuilderDelegate(
+                (ctx, i) {
+                  if (i < activities.length) {
+                    return Column(children: [
+                      ActivityTile(activities[i]),
+                      const Divider(height: 1, indent: 98),
+                    ]);
+                  }
+                  return const SizedBox(height: 40);
+                },
+                childCount: activities.length + 1,
               ),
-            ],
-          ),
+            ),
+          ],
         );
       },
     );
