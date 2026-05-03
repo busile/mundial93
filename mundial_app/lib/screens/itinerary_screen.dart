@@ -44,7 +44,7 @@ class ItineraryScreen extends ConsumerWidget {
                       DayCard(
                         day: item.day,
                         destination: item.dest,
-                        onTap: () => context.push('/day/${item.day.dayNumber}'),
+                        onTap: () => context.push('/day/${item.day.date}'),
                       ),
                       const Divider(height: 1, indent: 16),
                     ]);

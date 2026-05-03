@@ -536,65 +536,6 @@
       },
       "days": [
         {
-          "date": "2026-07-07",
-          "day_number": 7,
-          "theme": "Arrive Boston",
-          "theme_he": "הגעה לבוסטון",
-          "activities": [
-            {
-              "name": "Pick up Car 2 — Boston Airport",
-              "name_he": "איסוף רכב 2 — נמל תעופה בוסטון",
-              "time": "2:30pm",
-              "time_window": "afternoon",
-              "duration_min": 30,
-              "location": "Boston Logan International Airport",
-              "distance_km": 0,
-              "drive_min": 0,
-              "description": "Pick up Car 2 (VW Atlas 7-pax) at 14:30.",
-              "description_he": "לאסוף רכב 2 (VW Atlas 7 נוסעים) ב-14:30.",
-              "optional": false,
-              "accessibility_notes": null,
-              "booking_required": true,
-              "booking_status": "booked",
-              "is_game_event": false
-            },
-            {
-              "name": "Check in & light walk",
-              "name_he": "צ׳ק-אין וטיול קצר",
-              "time": null,
-              "time_window": "evening",
-              "duration_min": 60,
-              "location": "Arcadian Hotel, Boston",
-              "distance_km": 0,
-              "drive_min": 0,
-              "description": "Check in, freshen up. Light evening stroll around the hotel neighborhood.",
-              "description_he": "צ׳ק-אין, התרעננות. טיול ערב קצר סביב שכונת המלון.",
-              "optional": false,
-              "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
-              "is_game_event": false
-            },
-            {
-              "name": "Dinner near hotel",
-              "name_he": "ארוחת ערב ליד המלון",
-              "time": null,
-              "time_window": "evening",
-              "duration_min": 90,
-              "location": "Near Arcadian Hotel, Boston",
-              "distance_km": 1,
-              "drive_min": 5,
-              "description": "Low-key first night — find a restaurant near the hotel.",
-              "description_he": "לילה ראשון שקט — למצוא מסעדה ליד המלון.",
-              "optional": false,
-              "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
-              "is_game_event": false
-            }
-          ]
-        },
-        {
           "date": "2026-07-08",
           "day_number": 8,
           "theme": "Flume Gorge Day Trip",

@@ -8,8 +8,8 @@ import '../providers/trip_provider.dart';
 import '../widgets/activity_tile.dart';
 
 class DayScreen extends ConsumerWidget {
-  final int dayNumber;
-  const DayScreen({super.key, required this.dayNumber});
+  final String date;
+  const DayScreen({super.key, required this.date});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -20,10 +20,10 @@ class DayScreen extends ConsumerWidget {
       error: (e, _) => Center(child: Text('Error: $e')),
       data: (trip) {
         final allDays = trip.allDays;
-        final idx = allDays.indexWhere((d) => d.dayNumber == dayNumber);
+        final idx = allDays.indexWhere((d) => d.date == date);
         final day = idx >= 0 ? allDays[idx] : allDays.first;
         final dest = trip.destinations.firstWhere(
-            (d) => d.days.any((dy) => dy.dayNumber == dayNumber),
+            (d) => d.days.any((dy) => dy.date == date),
             orElse: () => trip.destinations.first);
         final color = cityColor(dest.city);
         final activities = day.sortedActivities;
@@ -103,39 +103,39 @@ class _DayNavBar extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-        const Divider(height: 1),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-          child: Row(
-            children: [
-              Expanded(
-                child: prevDay != null
-                    ? _NavButton(
-                        icon: Icons.chevron_left,
-                        day: prevDay!,
-                        isNext: false,
-                        color: color,
-                        s: s,
-                        onTap: () => context.go('/day/${prevDay!.dayNumber}'),
-                      )
-                    : const SizedBox(),
-              ),
-              Expanded(
-                child: nextDay != null
-                    ? _NavButton(
-                        icon: Icons.chevron_right,
-                        day: nextDay!,
-                        isNext: true,
-                        color: color,
-                        s: s,
-                        onTap: () => context.go('/day/${nextDay!.dayNumber}'),
-                      )
-                    : const SizedBox(),
-              ),
-            ],
+          const Divider(height: 1),
+          Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+            child: Row(
+              children: [
+                Expanded(
+                  child: prevDay != null
+                      ? _NavButton(
+                          icon: Icons.chevron_left,
+                          day: prevDay!,
+                          isNext: false,
+                          color: color,
+                          s: s,
+                          onTap: () => context.go('/day/${prevDay!.date}'),
+                        )
+                      : const SizedBox(),
+                ),
+                Expanded(
+                  child: nextDay != null
+                      ? _NavButton(
+                          icon: Icons.chevron_right,
+                          day: nextDay!,
+                          isNext: true,
+                          color: color,
+                          s: s,
+                          onTap: () => context.go('/day/${nextDay!.date}'),
+                        )
+                      : const SizedBox(),
+                ),
+              ],
+            ),
           ),
-        ),
-      ],
+        ],
       ),
     );
   }
