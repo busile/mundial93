@@ -51,7 +51,9 @@
               "accessibility_notes": "Flat, paved walkway — good for grandfather",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Las+Olas+Boulevard+Fort+Lauderdale+FL",
+              "waze_url": "https://waze.com/ul?q=Las+Olas+Boulevard+Fort+Lauderdale+FL"
             },
             {
               "name": "Dinner on Las Olas",
@@ -66,7 +68,9 @@
               "accessibility_notes": null,
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Las+Olas+Boulevard+Fort+Lauderdale+FL",
+              "waze_url": "https://waze.com/ul?q=Las+Olas+Boulevard+Fort+Lauderdale+FL"
             }
           ]
         },
@@ -88,7 +92,9 @@
               "accessibility_notes": "Seated tour — grandfather-friendly. Bring sun hat.",
               "booking_required": true,
               "booking_status": "to_book",
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Everglades+Holiday+Park+21940+Griffin+Rd+Fort+Lauderdale+FL",
+              "waze_url": "https://waze.com/ul?q=Everglades+Holiday+Park+21940+Griffin+Rd+Fort+Lauderdale+FL"
             },
             {
               "name": "Hotel pool & rest",
@@ -155,7 +161,9 @@
               "accessibility_notes": "Beach chairs and shade available. Parking nearby.",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Fort+Lauderdale+Beach+FL",
+              "waze_url": "https://waze.com/ul?q=Fort+Lauderdale+Beach+FL"
             },
             {
               "name": "Apex Shooting Center",
@@ -170,7 +178,9 @@
               "accessibility_notes": "Indoor, air-conditioned",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Apex+Shooting+Center+Fort+Lauderdale+FL",
+              "waze_url": "https://waze.com/ul?q=Apex+Shooting+Center+Fort+Lauderdale+FL"
             },
             {
               "name": "Hotel rest & game-day prep",
@@ -200,7 +210,9 @@
               "accessibility_notes": "Stadium has accessible seating — confirm at gate",
               "booking_required": true,
               "booking_status": "booked",
-              "is_game_event": true
+              "is_game_event": true,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Hard+Rock+Stadium+Miami+Gardens+FL",
+              "waze_url": "https://waze.com/ul?q=Hard+Rock+Stadium+Miami+Gardens+FL"
             }
           ]
         },
@@ -252,7 +264,9 @@
               "accessibility_notes": "Indoor, air-conditioned",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Shooting+Gallery+Range+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=The+Shooting+Gallery+Range+Orlando+FL"
             },
             {
               "name": "Disney Springs & July 4th Fireworks",
@@ -267,7 +281,9 @@
               "accessibility_notes": "Flat, well-paved paths. Wheelchair accessible throughout.",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Disney+Springs+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=Disney+Springs+Orlando+FL"
             }
           ]
         }
@@ -306,7 +322,9 @@
               "accessibility_notes": "Water entry may be challenging — grandfather can watch from shaded benches",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Kelly+Park+400+E+Kelly+Park+Rd+Apopka+FL",
+              "waze_url": "https://waze.com/ul?q=Kelly+Park+400+E+Kelly+Park+Rd+Apopka+FL"
             },
             {
               "name": "Andretti Indoor Karting",
@@ -321,7 +339,9 @@
               "accessibility_notes": "Grandfather can watch from viewing area",
               "booking_required": true,
               "booking_status": "to_book",
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Andretti+Indoor+Karting+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=Andretti+Indoor+Karting+Orlando+FL"
             },
             {
               "name": "Dinner on I-Drive",
@@ -358,7 +378,9 @@
               "accessibility_notes": "Coasters require transfer from wheelchair. Shows available from accessible seating. Outdoor queues — go early before peak heat.",
               "booking_required": true,
               "booking_status": "booked",
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=SeaWorld+Orlando+7007+SeaWorld+Dr+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=SeaWorld+Orlando+7007+SeaWorld+Dr+Orlando+FL"
             },
             {
               "name": "Dinner near hotel",
@@ -531,7 +553,9 @@
               "accessibility_notes": "Mostly accessible boardwalk — very good for grandfather. Some steps at gorge entrance.",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Flume+Gorge+Franconia+Notch+State+Park+NH",
+              "waze_url": "https://waze.com/ul?q=Flume+Gorge+Franconia+Notch+State+Park+NH"
             },
             {
               "name": "Cannon Mountain Aerial Tramway",
@@ -546,7 +570,9 @@
               "accessibility_notes": "Fully seated gondola — excellent for grandfather",
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Cannon+Mountain+Franconia+NH",
+              "waze_url": "https://waze.com/ul?q=Cannon+Mountain+Franconia+NH"
             },
             {
               "name": "Dinner in Boston North End",
@@ -561,7 +587,9 @@
               "accessibility_notes": null,
               "booking_required": false,
               "booking_status": null,
-              "is_game_event": false
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=North+End+Boston+MA",
+              "waze_url": "https://waze.com/ul?q=North+End+Boston+MA"
             }
           ]
         },
@@ -598,7 +626,9 @@
               "accessibility_notes": "Stadium has accessible seating — confirm at gate",
               "booking_required": true,
               "booking_status": "booked",
-              "is_game_event": true
+              "is_game_event": true,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Gillette+Stadium+Foxborough+MA",
+              "waze_url": "https://waze.com/ul?q=Gillette+Stadium+Foxborough+MA"
             }
           ]
         },

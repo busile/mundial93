@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../models/activity.dart';
 import 'accessibility_note.dart';
 import 'optional_badge.dart';
@@ -54,6 +55,18 @@ class _ActivityTileState extends State<ActivityTile> {
                   Text(a.location,
                       style: const TextStyle(
                           fontSize: 12, color: Color(0xFF757575))),
+                  if (a.mapsUrl != null || a.wazeUrl != null)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 3),
+                      child: Row(children: [
+                        if (a.wazeUrl != null) ...[
+                          _NavLink(icon: Icons.navigation_outlined, label: 'Waze', url: a.wazeUrl!),
+                          const SizedBox(width: 10),
+                        ],
+                        if (a.mapsUrl != null)
+                          _NavLink(icon: Icons.map_outlined, label: 'Map', url: a.mapsUrl!),
+                      ]),
+                    ),
                   if (a.accessibilityNotes != null)
                     AccessibilityNote(a.accessibilityNotes!),
                   if (_expanded) ...[
@@ -115,4 +128,33 @@ class _ActivityTileState extends State<ActivityTile> {
             style: TextStyle(
                 fontSize: 11, color: text, fontWeight: FontWeight.w600)),
       );
+}
+
+class _NavLink extends StatelessWidget {
+  final IconData icon;
+  final String label;
+  final String url;
+  const _NavLink({required this.icon, required this.label, required this.url});
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onTap: () => launchUrl(Uri.parse(url), mode: LaunchMode.externalApplication),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Icon(icon, size: 12, color: const Color(0xFF00897B)),
+          const SizedBox(width: 3),
+          Text(label,
+              style: const TextStyle(
+                fontSize: 12,
+                color: Color(0xFF00897B),
+                decoration: TextDecoration.underline,
+                decorationColor: Color(0xFF00897B),
+                decorationThickness: 1.5,
+              )),
+        ],
+      ),
+    );
+  }
 }
