@@ -21,12 +21,14 @@
 - ✅ **Game 32** — Fri Jul 3, Hard Rock Stadium, Miami Gardens
 - ✅ **Quarter-Final** — Thu Jul 9, Gillette Stadium, Foxborough
 
+### Activities
+- ✅ **Airboat Rides Fort Lauderdale** — Thu Jul 2, 08:30, private 90-min Silver tour, 4 pax, $450 cash or card (with fee). Captain Wayne Gilbert (561-252-4030, waynegilbertjr@gmail.com). GPS: 15490 Loxahatchee Road, Pompano FL 33076. 24-hr cancellation policy.
+
 ---
 
 ## Still To Book
 
 ### Fort Lauderdale / Miami (Jul 1–4)
-- [ ] **Everglades Airboat Tour** (Thu Jul 2 morning) — book in advance, popular in summer
 - [ ] **Fort Lauderdale Water Taxi** (Thu Jul 2 evening) — recommended to book ahead
 
 ### Orlando (Jul 4–7)

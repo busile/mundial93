@@ -62,7 +62,7 @@ class _ActivityTileState extends State<ActivityTile> {
                   Text(a.location,
                       style: const TextStyle(
                           fontSize: 12, color: Color(0xFF757575))),
-                  if (a.mapsUrl != null || a.wazeUrl != null)
+                  if (a.mapsUrl != null || a.wazeUrl != null || a.videoUrl != null)
                     Padding(
                       padding: const EdgeInsets.only(top: 3),
                       child: Row(children: [
@@ -70,8 +70,12 @@ class _ActivityTileState extends State<ActivityTile> {
                           _NavLink(icon: Icons.navigation_outlined, label: s.waze, url: a.wazeUrl!),
                           const SizedBox(width: 10),
                         ],
-                        if (a.mapsUrl != null)
+                        if (a.mapsUrl != null) ...[
                           _NavLink(icon: Icons.map_outlined, label: s.map, url: a.mapsUrl!),
+                          if (a.videoUrl != null) const SizedBox(width: 10),
+                        ],
+                        if (a.videoUrl != null)
+                          _NavLink(icon: Icons.play_circle_outline, label: s.video, url: a.videoUrl!),
                       ]),
                     ),
                   if (accessNote != null) AccessibilityNote(accessNote),

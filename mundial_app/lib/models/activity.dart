@@ -17,6 +17,7 @@ class Activity {
   final bool isGameEvent;
   final String? mapsUrl;
   final String? wazeUrl;
+  final String? videoUrl;
 
   const Activity({
     required this.name,
@@ -37,6 +38,7 @@ class Activity {
     required this.isGameEvent,
     this.mapsUrl,
     this.wazeUrl,
+    this.videoUrl,
   });
 
   factory Activity.fromJson(Map<String, dynamic> j) => Activity(
@@ -58,6 +60,7 @@ class Activity {
         isGameEvent: j['is_game_event'] as bool? ?? false,
         mapsUrl: j['maps_url'] as String?,
         wazeUrl: j['waze_url'] as String?,
+        videoUrl: j['video_url'] as String?,
       );
 
   int get sortKey {

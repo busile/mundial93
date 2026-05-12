@@ -34,6 +34,7 @@ class S {
   String get website => _t('Website', 'אתר');
   String get waze => 'Waze';
   String get map => _t('Map', 'מפה');
+  String get video => _t('Video', 'סרטון');
   String get booked => _t('Booked ✓', 'הוזמן ✓');
   String get bookInAdvance => _t('Book in advance', 'יש להזמין מראש');
   String get pickup => _t('Pickup', 'איסוף');
