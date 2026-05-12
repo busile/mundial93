@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "shell": "bash",
+            "command": "STAMP=\"mundial_app/build/web/index.html\"; [ -d mundial_app ] || exit 0; if [ -f \"$STAMP\" ] && ! find mundial_app/lib mundial_app/assets -type f -newer \"$STAMP\" 2>/dev/null | grep -q .; then exit 0; fi; (cd mundial_app && flutter build web > /tmp/mundial-build.log 2>&1) && echo '{\"systemMessage\":\"Flutter web build refreshed - build/web/ in sync with source.\"}' || echo '{\"continue\":false,\"stopReason\":\"Flutter web build failed. See /tmp/mundial-build.log and fix before stopping.\",\"systemMessage\":\"Flutter web build FAILED - see /tmp/mundial-build.log\"}'",
+            "timeout": 300,
+            "statusMessage": "Rebuilding Flutter web app to keep build/web/ in sync..."
+          }
+        ]
+      }
+    ]
+  }
+}
