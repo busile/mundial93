@@ -711,19 +711,38 @@
             {
               "name": "Check in — Sanctuary Hotel",
               "name_he": "צ׳ק-אין — מלון סנקצ׳ואורי",
-              "time": null,
+              "time": "5:30pm",
               "time_window": "evening",
               "duration_min": 60,
               "location": "Sanctuary Hotel, Midtown Manhattan",
               "distance_km": 15,
               "drive_min": 30,
-              "description": "Taxi/Uber from LaGuardia to Sanctuary Hotel, Midtown. Transit night only — no heavy activity planned.",
-              "description_he": "מונית/אובר מלגוארדיה למלון סנקצ׳ואורי, מידטאון. לילת מעבר בלבד — אין תכנית פעילות כבדה.",
+              "description": "Taxi/Uber from LaGuardia to Sanctuary Hotel, Midtown. Drop bags, quick freshen up — Summit visit at 6:30pm.",
+              "description_he": "מונית/אובר מלגוארדיה למלון סנקצ׳ואורי, מידטאון. להניח מזוודות, רענון מהיר — ביקור בסאמיט ב-18:30.",
               "optional": false,
               "accessibility_notes": null,
               "booking_required": false,
               "booking_status": null,
               "is_game_event": false
+            },
+            {
+              "name": "SUMMIT One Vanderbilt",
+              "name_he": "סאמיט וואן ונדרבילט",
+              "time": "6:30pm",
+              "time_window": "evening",
+              "duration_min": 120,
+              "location": "45 E 42nd St, New York (next to Grand Central)",
+              "distance_km": 0.6,
+              "drive_min": 10,
+              "description": "Pre-booked sunset visit. Sunset at 8:28pm — golden hour starts ~7:30pm. Mirrored rooms (Air, Levitation, Unity), outdoor terraces, 360° views from 93rd floor. ~600m walk from Sanctuary Hotel (8 min). Stay through sunset and skyline lights coming on (~9:00pm).",
+              "description_he": "ביקור שקיעה מוזמן מראש. שקיעה ב-20:28 — שעת הזהב מתחילה ב-19:30 בערך. חדרי מראות (Air, Levitation, Unity), מרפסות חיצוניות, נופי 360° מקומה 93. הליכה של 600 מטר מהמלון סנקצ׳ואורי (8 דקות). להישאר לשקיעה ולהדלקת אורות הקו הרקיע (~21:00).",
+              "optional": false,
+              "accessibility_notes": "Elevator access throughout. Mirrored floors can be disorienting — hold rail. Plenty of seating on terraces.",
+              "accessibility_notes_he": "גישה במעלית בכל המתחם. רצפות מראה עלולות לבלבל — להחזיק במעקה. הרבה מקומות ישיבה במרפסות.",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=SUMMIT+One+Vanderbilt+New+York"
             }
           ]
         }
