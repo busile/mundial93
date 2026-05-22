@@ -763,6 +763,45 @@
               "booking_status": "booked",
               "is_game_event": false,
               "maps_url": "https://www.google.com/maps/search/?api=1&query=SUMMIT+One+Vanderbilt+New+York"
+            },
+            {
+              "name": "Dinner — The Kunjip (Korean BBQ)",
+              "name_he": "ארוחת ערב — The Kunjip (קוריאני BBQ)",
+              "time": "9:30pm",
+              "time_window": "night",
+              "duration_min": 90,
+              "location": "32 W 32nd St, Koreatown",
+              "distance_km": 1.3,
+              "drive_min": 6,
+              "description": "Reservation booked for 9:30pm. Family-run K-town classic, traditional Korean BBQ. ~6 min taxi from Summit / Sanctuary Hotel.",
+              "description_he": "הזמנה מאושרת לשעה 21:30. מסעדה משפחתית קלאסית בקוריאטאון, BBQ קוריאני מסורתי. ~6 דקות מונית מסאמיט / מהמלון סנקצ׳ואורי.",
+              "optional": false,
+              "accessibility_notes": null,
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=The+Kunjip+32+W+32nd+St+New+York",
+              "waze_url": "https://waze.com/ul?q=The+Kunjip+32+W+32nd+St+New+York"
+            },
+            {
+              "name": "Dinner alt — Kang Ho Dong Baekjeong (walk-in backup)",
+              "name_he": "חלופה לארוחת ערב — קאנג הו דונג בקג׳ונג (ללא הזמנה)",
+              "time": "9:30pm",
+              "time_window": "night",
+              "duration_min": 90,
+              "location": "1 E 32nd St, Koreatown",
+              "distance_km": 1.3,
+              "drive_min": 6,
+              "description": "Walk-in backup if The Kunjip falls through. Does NOT take reservations for groups under 6. Lively K-town favorite — egg ring around the grill, kid-friendly spectacle. Expect a wait.",
+              "description_he": "גיבוי ללא הזמנה במידה ו-Kunjip ייפול. אינם מקבלים הזמנות לקבוצות פחות מ-6 איש. מסעדה פופולרית ותוססת בקוריאטאון — טבעת ביצים מסביב לגריל, חוויה כיפית לילד. צפויה המתנה.",
+              "optional": true,
+              "accessibility_notes": "Ground floor, accessible.",
+              "accessibility_notes_he": "קומת קרקע, נגיש.",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Kang+Ho+Dong+Baekjeong+1+E+32nd+St+New+York",
+              "waze_url": "https://waze.com/ul?q=Kang+Ho+Dong+Baekjeong+1+E+32nd+St+New+York"
             }
           ]
         }
