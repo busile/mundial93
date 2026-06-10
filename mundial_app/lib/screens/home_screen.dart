@@ -14,16 +14,16 @@ class HomeScreen extends ConsumerWidget {
     final s = S.fromBool(isHe);
     final location = GoRouterState.of(context).uri.path;
     final index = location.startsWith('/logistics') ? 1 : 0;
-    final canPop = context.canPop();
+    final isSubPage = location.contains('/day/');
 
     return LangScope(
       isHe: isHe,
       child: Scaffold(
         appBar: AppBar(
-          leading: canPop
+          leading: isSubPage
               ? IconButton(
-                  icon: const Icon(Icons.arrow_back),
-                  onPressed: () => context.pop(),
+                  icon: const Icon(Icons.home),
+                  onPressed: () => context.go('/'),
                 )
               : null,
           title: Text(

@@ -64,23 +64,23 @@
               "waze_url": "https://waze.com/ul?q=Las+Olas+Boulevard+Fort+Lauderdale+FL"
             },
             {
-              "name": "Dinner on Las Olas",
-              "name_he": "ארוחת ערב בלאס אולאס",
-              "time": null,
+              "name": "Dinner — House Las Olas",
+              "name_he": "ארוחת ערב — House Las Olas",
+              "time": "6:00pm",
               "time_window": "evening",
               "duration_min": 90,
-              "location": "Las Olas Boulevard",
+              "location": "1 W Las Olas Blvd, Fort Lauderdale, FL 33301",
               "distance_km": 1.2,
               "drive_min": 0,
-              "description": "Restaurant row — many options, no reservation needed on a Wednesday.",
-              "description_he": "שורת מסעדות — הרבה אפשרויות, אין צורך בהזמנה ביום רביעי.",
+              "description": "House Las Olas — reservation at 6:00pm. Upscale American dining on the boulevard.",
+              "description_he": "House Las Olas — הזמנה בשעה 18:00. מסעדה אמריקאית איכותית על השדרה.",
               "optional": false,
               "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
+              "booking_required": true,
+              "booking_status": "booked",
               "is_game_event": false,
-              "maps_url": "https://www.google.com/maps/search/?api=1&query=Las+Olas+Boulevard+Fort+Lauderdale+FL",
-              "waze_url": "https://waze.com/ul?q=Las+Olas+Boulevard+Fort+Lauderdale+FL"
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=House+Las+Olas+1+W+Las+Olas+Blvd+Fort+Lauderdale+FL",
+              "waze_url": "https://waze.com/ul?q=House+Las+Olas+1+W+Las+Olas+Blvd+Fort+Lauderdale+FL"
             }
           ]
         },
@@ -293,6 +293,26 @@
               "is_game_event": false
             },
             {
+              "name": "Shopping — Orlando Vineland Premium Outlets",
+              "name_he": "קניות — אאוטלט וינלנד אורלנדו",
+              "time": "2:30pm",
+              "time_window": "afternoon",
+              "duration_min": 90,
+              "location": "Orlando Vineland Premium Outlets, 8200 Vineland Ave, Orlando, FL 32821",
+              "distance_km": 3,
+              "drive_min": 5,
+              "description": "5 min from hotel. 160+ outlet stores — Nike, Coach, Michael Kors, Tommy Hilfiger, and more. July 4th sales. Go early before afternoon crowds build.",
+              "description_he": "5 דקות מהמלון. 160+ חנויות אאוטלט — נייקי, קואץ׳, מייקל קורס, טומי הילפיגר ועוד. מבצעי יום העצמאות. ללכת מוקדם לפני שהצפיפות גוברת.",
+              "optional": true,
+              "accessibility_notes": "Outdoor with covered walkways. Benches throughout — good for grandfather.",
+              "accessibility_notes_he": "חיצוני עם שבילים מקורים. ספסלים בכל הרחבה — מתאים לסבא.",
+              "booking_required": false,
+              "booking_status": null,
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Orlando+Vineland+Premium+Outlets+8200+Vineland+Ave+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=Orlando+Vineland+Premium+Outlets+8200+Vineland+Ave+Orlando+FL"
+            },
+            {
               "name": "Shooting Range — The Shooting Gallery",
               "name_he": "מטווח — The Shooting Gallery",
               "time": "3:30pm",
@@ -418,21 +438,24 @@
               "waze_url": "https://waze.com/ul?q=Andretti+Indoor+Karting+Orlando+FL"
             },
             {
-              "name": "Dinner on I-Drive",
-              "name_he": "ארוחת ערב ב-I-Drive",
-              "time": null,
+              "name": "Dinner — Mexas Tacos",
+              "name_he": "ארוחת ערב — מקסס טאקוס",
+              "time": "7:00pm",
               "time_window": "evening",
               "duration_min": 90,
-              "location": "International Drive, Orlando",
-              "distance_km": 18,
-              "drive_min": 18,
-              "description": "Plenty of restaurant options near Andretti.",
-              "description_he": "הרבה מסעדות ליד אנדרטי.",
+              "location": "Mexas Tacos, 8788 Vineland Ave, Orlando, FL 32821",
+              "distance_km": 5,
+              "drive_min": 5,
+              "description": "Authentic Mexican — tacos, fajitas, carnitas. Local hidden gem, family-owned. Same street as Vineland Outlets. Call ahead for group seating: (407) 560-9977.",
+              "description_he": "מקסיקני אותנטי — טאקוס, פחיטס, קרניטס. מסעדה מקומית משפחתית, אחת הטובות באזור. אותו רחוב כמו האאוטלט. להתקשר מראש לישיבה קבוצתית: (407) 560-9977.",
               "optional": false,
-              "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
-              "is_game_event": false
+              "accessibility_notes": "Call ahead to confirm accessible seating for grandfather.",
+              "accessibility_notes_he": "להתקשר מראש לאשר ישיבה נגישה לסבא.",
+              "booking_required": true,
+              "booking_status": "to_book",
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Mexas+Tacos+8788+Vineland+Ave+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=Mexas+Tacos+8788+Vineland+Ave+Orlando+FL"
             }
           ]
         },
@@ -463,21 +486,24 @@
               "waze_url": "https://waze.com/ul?q=SeaWorld+Orlando+7007+SeaWorld+Dr+Orlando+FL"
             },
             {
-              "name": "Dinner near hotel",
-              "name_he": "ארוחת ערב ליד המלון",
-              "time": null,
+              "name": "Dinner — The BOATHOUSE",
+              "name_he": "ארוחת ערב — ה-BOATHOUSE",
+              "time": "7:30pm",
               "time_window": "evening",
-              "duration_min": 90,
-              "location": "Near Buena Vista Suites",
+              "duration_min": 105,
+              "location": "The BOATHOUSE, Disney Springs, 1620 E Buena Vista Dr, Orlando, FL 32830",
               "distance_km": 5,
-              "drive_min": 10,
-              "description": "Head back after the park and find dinner near the hotel.",
-              "description_he": "לחזור מהפארק ולמצוא ארוחת ערב ליד המלון.",
+              "drive_min": 5,
+              "description": "Upscale waterfront restaurant — prime steaks, fresh seafood, stunning lake views. Reservation confirmed. Request a waterfront table. Amphibicar rides available nearby for after dinner.",
+              "description_he": "מסעדת שפת מים יוקרתית — סטייקים, פירות ים טריים, נוף לאגם. הזמנה מאושרת. לבקש שולחן עם נוף למים. טיולי אמפיביקר זמינים בסביבה לאחר הארוחה.",
               "optional": false,
-              "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
-              "is_game_event": false
+              "accessibility_notes": "Ground level, fully accessible. Comfortable seating — good for grandfather.",
+              "accessibility_notes_he": "קומת קרקע, נגיש לחלוטין. ישיבה נוחה — מתאים לסבא.",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=The+BOATHOUSE+Disney+Springs+1620+E+Buena+Vista+Dr+Orlando+FL",
+              "waze_url": "https://waze.com/ul?q=The+BOATHOUSE+Disney+Springs+1620+E+Buena+Vista+Dr+Orlando+FL"
             }
           ]
         },
@@ -537,6 +563,26 @@
               "booking_required": true,
               "booking_status": "booked",
               "is_game_event": false
+            },
+            {
+              "name": "Dinner — Washington Square Tavern",
+              "name_he": "ארוחת ערב — וושינגטון סקוור טאברן",
+              "time": "7:30pm",
+              "time_window": "evening",
+              "duration_min": 90,
+              "location": "Washington Square Tavern, 714 Washington St, Brookline, MA 02446",
+              "distance_km": 2,
+              "drive_min": 5,
+              "description": "Beloved Brookline gastropub — warm wood interior, classic American comfort food. Reservation confirmed. Perfect first dinner after a travel day.",
+              "description_he": "פאב גסטרו אהוב בברוקליין — פנים עץ חמים, אוכל אמריקני קלאסי. הזמנה מאושרת. ארוחת ערב ראשונה מושלמת אחרי יום נסיעות.",
+              "optional": false,
+              "accessibility_notes": "Ground level, accessible entrance. Comfortable seating for grandfather.",
+              "accessibility_notes_he": "קומת קרקע, כניסה נגישה. ישיבה נוחה לסבא.",
+              "booking_required": true,
+              "booking_status": "booked",
+              "is_game_event": false,
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Washington+Square+Tavern+714+Washington+St+Brookline+MA",
+              "waze_url": "https://waze.com/ul?q=Washington+Square+Tavern+714+Washington+St+Brookline+MA"
             }
           ]
         }
@@ -622,22 +668,23 @@
               "waze_url": "https://waze.com/ul?q=Cannon+Mountain+Franconia+NH"
             },
             {
-              "name": "Dinner in Boston North End",
-              "name_he": "ארוחת ערב בנורת׳ אנד, בוסטון",
-              "time": null,
+              "name": "Dinner — Antico Forno",
+              "name_he": "ארוחת ערב — אנטיקו פורנו",
+              "time": "7:30pm",
               "time_window": "evening",
               "duration_min": 90,
-              "location": "North End, Boston (Little Italy)",
+              "location": "Antico Forno, 93 Salem St, Boston, MA 02113",
               "distance_km": 175,
               "drive_min": 120,
-              "description": "Drive back (~2 hours). Dinner in the North End — Boston's best neighborhood for a special dinner.",
-              "description_he": "נסיעה חזרה (~2 שעות). ארוחת ערב בנורת׳ אנד — השכונה הטובה ביותר בבוסטון לארוחה מיוחדת.",
+              "description": "Drive back from NH (~2 hours). Classic North End Italian — wood-fired pizza and pasta, rustic atmosphere, lively buzz. Reservation confirmed. Stroll Hanover Street and grab a cannoli at Mike's Pastry after.",
+              "description_he": "נסיעה חזרה מ-NH (~2 שעות). איטלקי קלאסי בנורת׳ אנד — פיצה ופסטה מהתנור, אווירה כפרית ותוססת. הזמנה מאושרת. לטייל ברחוב האנובר ולקחת קנולי ב-Mike's Pastry אחרי.",
               "optional": false,
-              "accessibility_notes": null,
-              "booking_required": false,
-              "booking_status": null,
+              "accessibility_notes": "Confirm accessible seating when booking — North End streets are cobblestone.",
+              "accessibility_notes_he": "לאשר ישיבה נגישה בהזמנה — רחובות הנורת׳ אנד מרוצפים באבנים.",
+              "booking_required": true,
+              "booking_status": "booked",
               "is_game_event": false,
-              "maps_url": "https://www.google.com/maps/search/?api=1&query=North+End+Boston+MA",
+              "maps_url": "https://www.google.com/maps/search/?api=1&query=Antico+Forno+93+Salem+St+Boston+MA",
               "waze_url": "https://waze.com/ul?q=North+End+Boston+MA"
             }
           ]

@@ -31,6 +31,9 @@ class S {
   String get flights => _t('Flights', 'טיסות');
   String get hotels => _t('Hotels', 'מלונות');
   String get carRentals => _t('Car Rentals', 'השכרת רכב');
+  String get emergencyContacts => _t('Emergency Contacts', 'אנשי קשר לחירום');
+  String get travelAgency => _t('Travel Agency', 'סוכנות נסיעות');
+  String get callNow => _t('Call', 'חייג');
   String get website => _t('Website', 'אתר');
   String get waze => 'Waze';
   String get map => _t('Map', 'מפה');
